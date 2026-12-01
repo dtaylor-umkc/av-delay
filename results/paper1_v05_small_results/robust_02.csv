@@ -1,0 +1,6 @@
+repetition,training_size,hearts,fom_robust_ms,gp_robust_ms,robust_disagreement,fom_probability_at_fom_choice,fom_probability_at_gp_choice,probability_regret,gp_claimed_probability_at_gp_choice,gp_overstatement,max_abs_probability_error,fom_probability_ci_low,fom_probability_ci_high,probability_regret_ci_low,probability_regret_ci_high,regret_distinguishable_from_zero
+2,8,300,200.0,195.0,1,0.87,0.87,0.0,0.98,0.10999999999999999,0.10999999999999999,0.8272195707065882,0.9034246305872476,0.0,0.0,0
+2,16,300,200.0,200.0,0,0.87,0.87,0.0,0.87,0.0,0.0033333333333334103,0.8272195707065882,0.9034246305872476,0.0,0.0,0
+2,32,300,200.0,200.0,0,0.87,0.87,0.0,0.87,0.0,0.0033333333333334103,0.8272195707065882,0.9034246305872476,0.0,0.0,0
+2,64,300,200.0,200.0,0,0.87,0.87,0.0,0.87,0.0,0.0,0.8272195707065882,0.9034246305872476,0.0,0.0,0
+2,128,300,200.0,200.0,0,0.87,0.87,0.0,0.87,0.0,0.0,0.8272195707065882,0.9034246305872476,0.0,0.0,0

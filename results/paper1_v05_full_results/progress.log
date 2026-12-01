@@ -1,0 +1,219 @@
+[2026-11-21T11:18:36+00:00 | elapsed 0s] Paper 1 V05 FULL run started: 10 repetitions, training sizes (8, 12, 16, 24, 32, 48, 64, 128), 1000 evaluation hearts, 6 workers
+[2026-11-21T11:18:36+00:00 | elapsed 0s] FOM evaluation set : need 1000 accepted hearts
+[2026-11-21T11:18:36+00:00 | elapsed 0s]     FOM: 24/1000 accepted, 24 attempted, elapsed 0s
+[2026-11-21T11:18:36+00:00 | elapsed 0s]     FOM: 48/1000 accepted, 48 attempted, elapsed 0s
+[2026-11-21T11:18:36+00:00 | elapsed 0s]     FOM: 72/1000 accepted, 72 attempted, elapsed 0s
+[2026-11-21T11:18:36+00:00 | elapsed 0s]     FOM: 96/1000 accepted, 96 attempted, elapsed 0s
+[2026-11-21T11:18:36+00:00 | elapsed 0s]     FOM: 120/1000 accepted, 120 attempted, elapsed 0s
+[2026-11-21T11:18:36+00:00 | elapsed 0s]     FOM: 144/1000 accepted, 144 attempted, elapsed 0s
+[2026-11-21T11:18:36+00:00 | elapsed 0s]     FOM: 168/1000 accepted, 168 attempted, elapsed 0s
+[2026-11-21T11:18:36+00:00 | elapsed 0s]     FOM: 192/1000 accepted, 192 attempted, elapsed 0s
+[2026-11-21T11:18:36+00:00 | elapsed 0s]     FOM: 216/1000 accepted, 216 attempted, elapsed 0s
+[2026-11-21T11:18:36+00:00 | elapsed 0s]     FOM: 240/1000 accepted, 240 attempted, elapsed 0s
+[2026-11-21T11:18:36+00:00 | elapsed 0s]     FOM: 264/1000 accepted, 264 attempted, elapsed 0s
+[2026-11-21T11:18:36+00:00 | elapsed 0s]     FOM: 288/1000 accepted, 288 attempted, elapsed 0s
+[2026-11-21T11:18:36+00:00 | elapsed 0s]     FOM: 312/1000 accepted, 312 attempted, elapsed 0s
+[2026-11-21T11:20:20+00:00 | elapsed 104s]     FOM: 336/1000 accepted, 336 attempted, elapsed 104s
+[2026-11-21T11:22:05+00:00 | elapsed 209s]     FOM: 360/1000 accepted, 360 attempted, elapsed 209s
+[2026-11-21T11:23:37+00:00 | elapsed 300s]     FOM: 384/1000 accepted, 384 attempted, elapsed 300s
+[2026-11-21T11:25:27+00:00 | elapsed 410s]     FOM: 408/1000 accepted, 408 attempted, elapsed 410s
+[2026-11-21T11:27:03+00:00 | elapsed 506s]     FOM: 432/1000 accepted, 432 attempted, elapsed 506s
+[2026-11-21T11:28:48+00:00 | elapsed 612s]     FOM: 456/1000 accepted, 456 attempted, elapsed 612s
+[2026-11-21T11:30:30+00:00 | elapsed 714s]     FOM: 480/1000 accepted, 480 attempted, elapsed 714s
+[2026-11-21T11:32:12+00:00 | elapsed 816s]     FOM: 504/1000 accepted, 504 attempted, elapsed 816s
+[2026-11-21T11:34:00+00:00 | elapsed 924s]     FOM: 528/1000 accepted, 528 attempted, elapsed 924s
+[2026-11-21T11:35:46+00:00 | elapsed 1,030s]     FOM: 552/1000 accepted, 552 attempted, elapsed 1,030s
+[2026-11-21T11:37:35+00:00 | elapsed 1,139s]     FOM: 576/1000 accepted, 576 attempted, elapsed 1,139s
+[2026-11-21T11:39:12+00:00 | elapsed 1,235s]     FOM: 600/1000 accepted, 600 attempted, elapsed 1,235s
+[2026-11-21T11:40:52+00:00 | elapsed 1,336s]     FOM: 624/1000 accepted, 624 attempted, elapsed 1,336s
+[2026-11-21T11:42:32+00:00 | elapsed 1,436s]     FOM: 648/1000 accepted, 648 attempted, elapsed 1,436s
+[2026-11-21T11:44:09+00:00 | elapsed 1,532s]     FOM: 672/1000 accepted, 672 attempted, elapsed 1,532s
+[2026-11-21T11:45:46+00:00 | elapsed 1,630s]     FOM: 696/1000 accepted, 696 attempted, elapsed 1,630s
+[2026-11-21T11:47:33+00:00 | elapsed 1,736s]     FOM: 720/1000 accepted, 720 attempted, elapsed 1,736s
+[2026-11-21T11:49:16+00:00 | elapsed 1,840s]     FOM: 744/1000 accepted, 744 attempted, elapsed 1,840s
+[2026-11-21T11:50:57+00:00 | elapsed 1,940s]     FOM: 768/1000 accepted, 768 attempted, elapsed 1,940s
+[2026-11-21T11:52:35+00:00 | elapsed 2,039s]     FOM: 792/1000 accepted, 792 attempted, elapsed 2,039s
+[2026-11-21T11:54:16+00:00 | elapsed 2,140s]     FOM: 816/1000 accepted, 816 attempted, elapsed 2,140s
+[2026-11-21T11:55:59+00:00 | elapsed 2,243s]     FOM: 840/1000 accepted, 840 attempted, elapsed 2,243s
+[2026-11-21T11:57:28+00:00 | elapsed 2,331s]     FOM: 864/1000 accepted, 864 attempted, elapsed 2,331s
+[2026-11-21T11:59:09+00:00 | elapsed 2,433s]     FOM: 888/1000 accepted, 888 attempted, elapsed 2,433s
+[2026-11-21T12:00:44+00:00 | elapsed 2,528s]     FOM: 912/1000 accepted, 912 attempted, elapsed 2,528s
+[2026-11-21T12:02:34+00:00 | elapsed 2,637s]     FOM: 936/1000 accepted, 936 attempted, elapsed 2,637s
+[2026-11-21T12:04:13+00:00 | elapsed 2,736s]     FOM: 960/1000 accepted, 960 attempted, elapsed 2,736s
+[2026-11-21T12:05:57+00:00 | elapsed 2,841s]     FOM: 984/1000 accepted, 984 attempted, elapsed 2,841s
+[2026-11-21T12:07:48+00:00 | elapsed 2,952s]     FOM: 1000/1000 accepted, 1008 attempted, elapsed 2,952s
+[2026-11-21T12:07:48+00:00 | elapsed 2,952s] FOM evaluation set done in 2,952s (0 of 1008 rejected)
+[2026-11-21T12:07:48+00:00 | elapsed 2,952s] Projected FOM time for the full run: 1.9 h (GP and analysis extra)
+[2026-11-21T12:07:48+00:00 | elapsed 2,952s] FOM training set 1: need 128 accepted hearts
+[2026-11-21T12:07:48+00:00 | elapsed 2,952s]     FOM: 24/128 accepted, 24 attempted, elapsed 0s
+[2026-11-21T12:07:48+00:00 | elapsed 2,952s]     FOM: 48/128 accepted, 48 attempted, elapsed 0s
+[2026-11-21T12:07:48+00:00 | elapsed 2,952s]     FOM: 72/128 accepted, 72 attempted, elapsed 0s
+[2026-11-21T12:07:48+00:00 | elapsed 2,952s]     FOM: 96/128 accepted, 96 attempted, elapsed 0s
+[2026-11-21T12:07:48+00:00 | elapsed 2,952s]     FOM: 120/128 accepted, 120 attempted, elapsed 0s
+[2026-11-21T12:07:48+00:00 | elapsed 2,952s]     FOM: 128/128 accepted, 144 attempted, elapsed 0s
+[2026-11-21T12:07:49+00:00 | elapsed 2,952s] FOM training set done in 0s (0 of 144 rejected)
+[2026-11-21T12:07:49+00:00 | elapsed 2,952s] Rep 1, size 8: GP fitted in 0.118s; warnings 0; at bound False
+[2026-11-21T12:07:49+00:00 | elapsed 2,953s] Rep 1, size 12: GP fitted in 0.115s; warnings 0; at bound False
+[2026-11-21T12:07:50+00:00 | elapsed 2,953s] Rep 1, size 16: GP fitted in 0.161s; warnings 0; at bound False
+[2026-11-21T12:07:51+00:00 | elapsed 2,954s] Rep 1, size 24: GP fitted in 0.735s; warnings 1; at bound False
+[2026-11-21T12:07:52+00:00 | elapsed 2,955s] Rep 1, size 32: GP fitted in 0.881s; warnings 1; at bound False
+[2026-11-21T12:07:54+00:00 | elapsed 2,957s] Rep 1, size 48: GP fitted in 1.721s; warnings 2; at bound False
+[2026-11-21T12:07:56+00:00 | elapsed 2,960s] Rep 1, size 64: GP fitted in 1.931s; warnings 0; at bound False
+[2026-11-21T12:08:05+00:00 | elapsed 2,968s] Rep 1, size 128: GP fitted in 8.3s; warnings 0; at bound False
+[2026-11-21T12:08:07+00:00 | elapsed 2,971s] Repetition 1 complete (8,000 case comparisons)
+[2026-11-21T12:08:07+00:00 | elapsed 2,971s] FOM training set 2: need 128 accepted hearts
+[2026-11-21T12:08:07+00:00 | elapsed 2,971s]     FOM: 24/128 accepted, 24 attempted, elapsed 0s
+[2026-11-21T12:08:07+00:00 | elapsed 2,971s]     FOM: 48/128 accepted, 48 attempted, elapsed 0s
+[2026-11-21T12:08:07+00:00 | elapsed 2,971s]     FOM: 72/128 accepted, 72 attempted, elapsed 0s
+[2026-11-21T12:08:07+00:00 | elapsed 2,971s]     FOM: 96/128 accepted, 96 attempted, elapsed 0s
+[2026-11-21T12:08:07+00:00 | elapsed 2,971s]     FOM: 120/128 accepted, 120 attempted, elapsed 0s
+[2026-11-21T12:08:07+00:00 | elapsed 2,971s]     FOM: 128/128 accepted, 144 attempted, elapsed 0s
+[2026-11-21T12:08:07+00:00 | elapsed 2,971s] FOM training set done in 0s (0 of 144 rejected)
+[2026-11-21T12:08:07+00:00 | elapsed 2,971s] Rep 2, size 8: GP fitted in 0.093s; warnings 0; at bound False
+[2026-11-21T12:08:08+00:00 | elapsed 2,971s] Rep 2, size 12: GP fitted in 0.12s; warnings 0; at bound False
+[2026-11-21T12:08:08+00:00 | elapsed 2,972s] Rep 2, size 16: GP fitted in 0.185s; warnings 0; at bound False
+[2026-11-21T12:08:09+00:00 | elapsed 2,972s] Rep 2, size 24: GP fitted in 0.349s; warnings 0; at bound False
+[2026-11-21T12:08:10+00:00 | elapsed 2,974s] Rep 2, size 32: GP fitted in 0.814s; warnings 1; at bound False
+[2026-11-21T12:08:13+00:00 | elapsed 2,976s] Rep 2, size 48: GP fitted in 2.337s; warnings 1; at bound False
+[2026-11-21T12:08:16+00:00 | elapsed 2,980s] Rep 2, size 64: GP fitted in 3.35s; warnings 1; at bound False
+[2026-11-21T12:08:30+00:00 | elapsed 2,994s] Rep 2, size 128: GP fitted in 13.469s; warnings 0; at bound False
+[2026-11-21T12:08:32+00:00 | elapsed 2,996s] Repetition 2 complete (8,000 case comparisons)
+[2026-11-21T12:08:32+00:00 | elapsed 2,996s] FOM training set 3: need 128 accepted hearts
+[2026-11-21T12:08:32+00:00 | elapsed 2,996s]     FOM: 24/128 accepted, 24 attempted, elapsed 0s
+[2026-11-21T12:08:32+00:00 | elapsed 2,996s]     FOM: 48/128 accepted, 48 attempted, elapsed 0s
+[2026-11-21T12:08:32+00:00 | elapsed 2,996s]     FOM: 72/128 accepted, 72 attempted, elapsed 0s
+[2026-11-21T12:08:32+00:00 | elapsed 2,996s]     FOM: 96/128 accepted, 96 attempted, elapsed 0s
+[2026-11-21T12:08:32+00:00 | elapsed 2,996s]     FOM: 120/128 accepted, 120 attempted, elapsed 0s
+[2026-11-21T12:08:32+00:00 | elapsed 2,996s]     FOM: 128/128 accepted, 144 attempted, elapsed 0s
+[2026-11-21T12:08:32+00:00 | elapsed 2,996s] FOM training set done in 0s (0 of 144 rejected)
+[2026-11-21T12:08:33+00:00 | elapsed 2,996s] Rep 3, size 8: GP fitted in 0.113s; warnings 1; at bound True
+[2026-11-21T12:08:33+00:00 | elapsed 2,997s] Rep 3, size 12: GP fitted in 0.123s; warnings 0; at bound False
+[2026-11-21T12:08:34+00:00 | elapsed 2,997s] Rep 3, size 16: GP fitted in 0.215s; warnings 0; at bound False
+[2026-11-21T12:08:34+00:00 | elapsed 2,998s] Rep 3, size 24: GP fitted in 0.466s; warnings 0; at bound False
+[2026-11-21T12:08:36+00:00 | elapsed 2,999s] Rep 3, size 32: GP fitted in 1.074s; warnings 2; at bound False
+[2026-11-21T12:08:37+00:00 | elapsed 3,001s] Rep 3, size 48: GP fitted in 1.275s; warnings 0; at bound False
+[2026-11-21T12:08:40+00:00 | elapsed 3,004s] Rep 3, size 64: GP fitted in 2.466s; warnings 1; at bound False
+[2026-11-21T12:08:57+00:00 | elapsed 3,021s] Rep 3, size 128: GP fitted in 16.787s; warnings 2; at bound False
+[2026-11-21T12:08:59+00:00 | elapsed 3,023s] Repetition 3 complete (8,000 case comparisons)
+[2026-11-21T12:08:59+00:00 | elapsed 3,023s] FOM training set 4: need 128 accepted hearts
+[2026-11-21T12:10:35+00:00 | elapsed 3,118s]     FOM: 24/128 accepted, 24 attempted, elapsed 95s
+[2026-11-21T12:12:10+00:00 | elapsed 3,214s]     FOM: 48/128 accepted, 48 attempted, elapsed 191s
+[2026-11-21T12:14:03+00:00 | elapsed 3,327s]     FOM: 72/128 accepted, 72 attempted, elapsed 304s
+[2026-11-21T12:15:41+00:00 | elapsed 3,425s]     FOM: 96/128 accepted, 96 attempted, elapsed 402s
+[2026-11-21T12:17:24+00:00 | elapsed 3,528s]     FOM: 120/128 accepted, 120 attempted, elapsed 505s
+[2026-11-21T12:19:06+00:00 | elapsed 3,630s]     FOM: 128/128 accepted, 144 attempted, elapsed 607s
+[2026-11-21T12:19:06+00:00 | elapsed 3,630s] FOM training set done in 607s (0 of 144 rejected)
+[2026-11-21T12:19:06+00:00 | elapsed 3,630s] Rep 4, size 8: GP fitted in 0.194s; warnings 0; at bound False
+[2026-11-21T12:19:07+00:00 | elapsed 3,630s] Rep 4, size 12: GP fitted in 0.166s; warnings 1; at bound False
+[2026-11-21T12:19:07+00:00 | elapsed 3,631s] Rep 4, size 16: GP fitted in 0.165s; warnings 0; at bound False
+[2026-11-21T12:19:08+00:00 | elapsed 3,632s] Rep 4, size 24: GP fitted in 0.399s; warnings 0; at bound False
+[2026-11-21T12:19:09+00:00 | elapsed 3,633s] Rep 4, size 32: GP fitted in 0.903s; warnings 1; at bound False
+[2026-11-21T12:19:11+00:00 | elapsed 3,634s] Rep 4, size 48: GP fitted in 1.083s; warnings 0; at bound False
+[2026-11-21T12:19:13+00:00 | elapsed 3,636s] Rep 4, size 64: GP fitted in 1.757s; warnings 0; at bound False
+[2026-11-21T12:19:26+00:00 | elapsed 3,650s] Rep 4, size 128: GP fitted in 13.442s; warnings 1; at bound False
+[2026-11-21T12:19:29+00:00 | elapsed 3,652s] Repetition 4 complete (8,000 case comparisons)
+[2026-11-21T12:19:29+00:00 | elapsed 3,652s] FOM training set 5: need 128 accepted hearts
+[2026-11-21T12:21:04+00:00 | elapsed 3,748s]     FOM: 24/128 accepted, 24 attempted, elapsed 96s
+[2026-11-21T12:22:48+00:00 | elapsed 3,852s]     FOM: 48/128 accepted, 48 attempted, elapsed 199s
+[2026-11-21T12:24:26+00:00 | elapsed 3,950s]     FOM: 72/128 accepted, 72 attempted, elapsed 298s
+[2026-11-21T12:26:08+00:00 | elapsed 4,051s]     FOM: 96/128 accepted, 96 attempted, elapsed 399s
+[2026-11-21T12:27:52+00:00 | elapsed 4,156s]     FOM: 120/128 accepted, 120 attempted, elapsed 503s
+[2026-11-21T12:29:36+00:00 | elapsed 4,259s]     FOM: 128/128 accepted, 144 attempted, elapsed 607s
+[2026-11-21T12:29:36+00:00 | elapsed 4,259s] FOM training set done in 607s (0 of 144 rejected)
+[2026-11-21T12:29:36+00:00 | elapsed 4,260s] Rep 5, size 8: GP fitted in 0.096s; warnings 0; at bound False
+[2026-11-21T12:29:36+00:00 | elapsed 4,260s] Rep 5, size 12: GP fitted in 0.22s; warnings 0; at bound False
+[2026-11-21T12:29:37+00:00 | elapsed 4,261s] Rep 5, size 16: GP fitted in 0.165s; warnings 0; at bound False
+[2026-11-21T12:29:37+00:00 | elapsed 4,261s] Rep 5, size 24: GP fitted in 0.265s; warnings 0; at bound False
+[2026-11-21T12:29:38+00:00 | elapsed 4,262s] Rep 5, size 32: GP fitted in 0.48s; warnings 0; at bound False
+[2026-11-21T12:29:40+00:00 | elapsed 4,264s] Rep 5, size 48: GP fitted in 1.501s; warnings 2; at bound False
+[2026-11-21T12:29:43+00:00 | elapsed 4,266s] Rep 5, size 64: GP fitted in 2.407s; warnings 1; at bound False
+[2026-11-21T12:30:02+00:00 | elapsed 4,286s] Rep 5, size 128: GP fitted in 19.268s; warnings 3; at bound False
+[2026-11-21T12:30:04+00:00 | elapsed 4,288s] Repetition 5 complete (8,000 case comparisons)
+[2026-11-21T12:30:04+00:00 | elapsed 4,288s] FOM training set 6: need 128 accepted hearts
+[2026-11-21T12:31:48+00:00 | elapsed 4,392s]     FOM: 24/128 accepted, 24 attempted, elapsed 104s
+[2026-11-21T12:33:36+00:00 | elapsed 4,500s]     FOM: 48/128 accepted, 48 attempted, elapsed 212s
+[2026-11-21T12:35:21+00:00 | elapsed 4,605s]     FOM: 72/128 accepted, 72 attempted, elapsed 317s
+[2026-11-21T12:37:09+00:00 | elapsed 4,713s]     FOM: 96/128 accepted, 96 attempted, elapsed 425s
+[2026-11-21T12:38:43+00:00 | elapsed 4,807s]     FOM: 120/128 accepted, 120 attempted, elapsed 519s
+[2026-11-21T12:40:18+00:00 | elapsed 4,901s]     FOM: 128/128 accepted, 144 attempted, elapsed 613s
+[2026-11-21T12:40:18+00:00 | elapsed 4,902s] FOM training set done in 613s (0 of 144 rejected)
+[2026-11-21T12:40:18+00:00 | elapsed 4,902s] Rep 6, size 8: GP fitted in 0.131s; warnings 0; at bound False
+[2026-11-21T12:40:19+00:00 | elapsed 4,902s] Rep 6, size 12: GP fitted in 0.119s; warnings 0; at bound False
+[2026-11-21T12:40:19+00:00 | elapsed 4,903s] Rep 6, size 16: GP fitted in 0.16s; warnings 0; at bound False
+[2026-11-21T12:40:20+00:00 | elapsed 4,903s] Rep 6, size 24: GP fitted in 0.465s; warnings 0; at bound False
+[2026-11-21T12:40:21+00:00 | elapsed 4,905s] Rep 6, size 32: GP fitted in 0.839s; warnings 1; at bound False
+[2026-11-21T12:40:23+00:00 | elapsed 4,907s] Rep 6, size 48: GP fitted in 2.176s; warnings 2; at bound False
+[2026-11-21T12:40:26+00:00 | elapsed 4,910s] Rep 6, size 64: GP fitted in 2.732s; warnings 1; at bound False
+[2026-11-21T12:40:37+00:00 | elapsed 4,920s] Rep 6, size 128: GP fitted in 9.955s; warnings 1; at bound False
+[2026-11-21T12:40:39+00:00 | elapsed 4,923s] Repetition 6 complete (8,000 case comparisons)
+[2026-11-21T12:40:39+00:00 | elapsed 4,923s] FOM training set 7: need 128 accepted hearts
+[2026-11-21T12:42:20+00:00 | elapsed 5,024s]     FOM: 24/128 accepted, 24 attempted, elapsed 101s
+[2026-11-21T12:43:55+00:00 | elapsed 5,119s]     FOM: 48/128 accepted, 48 attempted, elapsed 196s
+[2026-11-21T12:45:33+00:00 | elapsed 5,217s]     FOM: 72/128 accepted, 72 attempted, elapsed 294s
+[2026-11-21T12:47:14+00:00 | elapsed 5,318s]     FOM: 96/128 accepted, 96 attempted, elapsed 395s
+[2026-11-21T12:48:54+00:00 | elapsed 5,418s]     FOM: 120/128 accepted, 120 attempted, elapsed 495s
+[2026-11-21T12:50:35+00:00 | elapsed 5,519s]     FOM: 128/128 accepted, 144 attempted, elapsed 596s
+[2026-11-21T12:50:35+00:00 | elapsed 5,519s] FOM training set done in 596s (0 of 144 rejected)
+[2026-11-21T12:50:35+00:00 | elapsed 5,519s] Rep 7, size 8: GP fitted in 0.09s; warnings 0; at bound False
+[2026-11-21T12:50:36+00:00 | elapsed 5,519s] Rep 7, size 12: GP fitted in 0.118s; warnings 0; at bound False
+[2026-11-21T12:50:36+00:00 | elapsed 5,520s] Rep 7, size 16: GP fitted in 0.294s; warnings 0; at bound False
+[2026-11-21T12:50:37+00:00 | elapsed 5,521s] Rep 7, size 24: GP fitted in 0.451s; warnings 0; at bound False
+[2026-11-21T12:50:39+00:00 | elapsed 5,522s] Rep 7, size 32: GP fitted in 1.052s; warnings 1; at bound False
+[2026-11-21T12:50:41+00:00 | elapsed 5,524s] Rep 7, size 48: GP fitted in 1.698s; warnings 1; at bound False
+[2026-11-21T12:50:44+00:00 | elapsed 5,528s] Rep 7, size 64: GP fitted in 3.138s; warnings 0; at bound False
+[2026-11-21T12:50:57+00:00 | elapsed 5,541s] Rep 7, size 128: GP fitted in 13.235s; warnings 1; at bound False
+[2026-11-21T12:51:00+00:00 | elapsed 5,543s] Repetition 7 complete (8,000 case comparisons)
+[2026-11-21T12:51:00+00:00 | elapsed 5,543s] FOM training set 8: need 128 accepted hearts
+[2026-11-21T12:52:39+00:00 | elapsed 5,643s]     FOM: 24/128 accepted, 24 attempted, elapsed 99s
+[2026-11-21T12:54:25+00:00 | elapsed 5,749s]     FOM: 48/128 accepted, 48 attempted, elapsed 205s
+[2026-11-21T12:56:06+00:00 | elapsed 5,849s]     FOM: 72/128 accepted, 72 attempted, elapsed 306s
+[2026-11-21T12:57:44+00:00 | elapsed 5,948s]     FOM: 96/128 accepted, 96 attempted, elapsed 404s
+[2026-11-21T12:59:36+00:00 | elapsed 6,059s]     FOM: 120/128 accepted, 120 attempted, elapsed 516s
+[2026-11-21T13:01:17+00:00 | elapsed 6,161s]     FOM: 128/128 accepted, 144 attempted, elapsed 618s
+[2026-11-21T13:01:17+00:00 | elapsed 6,161s] FOM training set done in 618s (0 of 144 rejected)
+[2026-11-21T13:01:18+00:00 | elapsed 6,161s] Rep 8, size 8: GP fitted in 0.099s; warnings 0; at bound False
+[2026-11-21T13:01:18+00:00 | elapsed 6,162s] Rep 8, size 12: GP fitted in 0.129s; warnings 0; at bound False
+[2026-11-21T13:01:19+00:00 | elapsed 6,162s] Rep 8, size 16: GP fitted in 0.263s; warnings 0; at bound False
+[2026-11-21T13:01:19+00:00 | elapsed 6,163s] Rep 8, size 24: GP fitted in 0.5s; warnings 0; at bound False
+[2026-11-21T13:01:20+00:00 | elapsed 6,164s] Rep 8, size 32: GP fitted in 0.669s; warnings 0; at bound False
+[2026-11-21T13:01:23+00:00 | elapsed 6,166s] Rep 8, size 48: GP fitted in 1.884s; warnings 3; at bound False
+[2026-11-21T13:01:25+00:00 | elapsed 6,169s] Rep 8, size 64: GP fitted in 2.634s; warnings 2; at bound False
+[2026-11-21T13:01:40+00:00 | elapsed 6,184s] Rep 8, size 128: GP fitted in 14.663s; warnings 1; at bound False
+[2026-11-21T13:01:43+00:00 | elapsed 6,186s] Repetition 8 complete (8,000 case comparisons)
+[2026-11-21T13:01:43+00:00 | elapsed 6,186s] FOM training set 9: need 128 accepted hearts
+[2026-11-21T13:03:20+00:00 | elapsed 6,283s]     FOM: 24/128 accepted, 24 attempted, elapsed 97s
+[2026-11-21T13:04:54+00:00 | elapsed 6,378s]     FOM: 48/128 accepted, 48 attempted, elapsed 191s
+[2026-11-21T13:06:37+00:00 | elapsed 6,481s]     FOM: 72/128 accepted, 72 attempted, elapsed 294s
+[2026-11-21T13:08:18+00:00 | elapsed 6,582s]     FOM: 96/128 accepted, 96 attempted, elapsed 395s
+[2026-11-21T13:09:58+00:00 | elapsed 6,682s]     FOM: 120/128 accepted, 120 attempted, elapsed 495s
+[2026-11-21T13:11:42+00:00 | elapsed 6,786s]     FOM: 128/128 accepted, 144 attempted, elapsed 599s
+[2026-11-21T13:11:42+00:00 | elapsed 6,786s] FOM training set done in 600s (0 of 144 rejected)
+[2026-11-21T13:11:42+00:00 | elapsed 6,786s] Rep 9, size 8: GP fitted in 0.088s; warnings 0; at bound False
+[2026-11-21T13:11:43+00:00 | elapsed 6,787s] Rep 9, size 12: GP fitted in 0.249s; warnings 0; at bound False
+[2026-11-21T13:11:43+00:00 | elapsed 6,787s] Rep 9, size 16: GP fitted in 0.162s; warnings 0; at bound False
+[2026-11-21T13:11:44+00:00 | elapsed 6,788s] Rep 9, size 24: GP fitted in 0.398s; warnings 0; at bound False
+[2026-11-21T13:11:45+00:00 | elapsed 6,789s] Rep 9, size 32: GP fitted in 0.571s; warnings 0; at bound False
+[2026-11-21T13:11:47+00:00 | elapsed 6,790s] Rep 9, size 48: GP fitted in 1.436s; warnings 2; at bound False
+[2026-11-21T13:11:50+00:00 | elapsed 6,794s] Rep 9, size 64: GP fitted in 3.179s; warnings 3; at bound False
+[2026-11-21T13:12:04+00:00 | elapsed 6,808s] Rep 9, size 128: GP fitted in 13.621s; warnings 1; at bound False
+[2026-11-21T13:12:07+00:00 | elapsed 6,810s] Repetition 9 complete (8,000 case comparisons)
+[2026-11-21T13:12:07+00:00 | elapsed 6,810s] FOM training set 10: need 128 accepted hearts
+[2026-11-21T13:13:53+00:00 | elapsed 6,916s]     FOM: 24/128 accepted, 24 attempted, elapsed 106s
+[2026-11-21T13:15:31+00:00 | elapsed 7,014s]     FOM: 48/128 accepted, 48 attempted, elapsed 204s
+[2026-11-21T13:17:16+00:00 | elapsed 7,120s]     FOM: 72/128 accepted, 72 attempted, elapsed 310s
+[2026-11-21T13:19:00+00:00 | elapsed 7,224s]     FOM: 96/128 accepted, 96 attempted, elapsed 414s
+[2026-11-21T13:20:33+00:00 | elapsed 7,317s]     FOM: 120/128 accepted, 120 attempted, elapsed 506s
+[2026-11-21T13:22:14+00:00 | elapsed 7,418s]     FOM: 128/128 accepted, 144 attempted, elapsed 608s
+[2026-11-21T13:22:14+00:00 | elapsed 7,418s] FOM training set done in 608s (0 of 144 rejected)
+[2026-11-21T13:22:14+00:00 | elapsed 7,418s] Rep 10, size 8: GP fitted in 0.091s; warnings 0; at bound False
+[2026-11-21T13:22:15+00:00 | elapsed 7,418s] Rep 10, size 12: GP fitted in 0.141s; warnings 0; at bound False
+[2026-11-21T13:22:15+00:00 | elapsed 7,419s] Rep 10, size 16: GP fitted in 0.217s; warnings 0; at bound False
+[2026-11-21T13:22:16+00:00 | elapsed 7,420s] Rep 10, size 24: GP fitted in 0.365s; warnings 0; at bound False
+[2026-11-21T13:22:17+00:00 | elapsed 7,420s] Rep 10, size 32: GP fitted in 0.496s; warnings 0; at bound False
+[2026-11-21T13:22:18+00:00 | elapsed 7,422s] Rep 10, size 48: GP fitted in 1.478s; warnings 1; at bound False
+[2026-11-21T13:22:22+00:00 | elapsed 7,425s] Rep 10, size 64: GP fitted in 2.832s; warnings 2; at bound False
+[2026-11-21T13:22:39+00:00 | elapsed 7,443s] Rep 10, size 128: GP fitted in 17.44s; warnings 4; at bound False
+[2026-11-21T13:22:42+00:00 | elapsed 7,445s] Repetition 10 complete (8,000 case comparisons)
+[2026-11-21T13:22:42+00:00 | elapsed 7,445s] Summarizing results
+[2026-11-21T13:22:47+00:00 | elapsed 7,450s] Summaries, report.txt and figures written
+[2026-11-21T13:22:47+00:00 | elapsed 7,450s] Experiment complete

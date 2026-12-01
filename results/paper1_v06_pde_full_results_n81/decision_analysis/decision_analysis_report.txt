@@ -1,0 +1,53 @@
+DECISION-RULE AND CERTIFICATION ANALYSIS (PDE)
+
+1. CONSEQUENTIAL D2 DISAGREEMENT BY RULE AND TRAINING SIZE (mean over repetitions)
+   rule                           8      12      16      24      32      48      64
+   baseline                  20.92%   9.04%   0.80%   1.56%   2.12%   1.52%   0.44%
+   activation_priority       27.20%  11.72%   8.56%   4.48%   2.60%   1.16%   0.28%
+   pacing_limit_20           20.92%   9.04%   0.80%   1.56%   2.12%   1.52%   0.44%
+   pacing_limit_30           20.92%   9.04%   0.80%   1.56%   2.12%   1.52%   0.44%
+   activation_limit_170      20.56%   8.48%   1.16%   1.44%   1.96%   1.52%   0.44%
+   activation_limit_180      21.60%   9.76%   1.36%   1.60%   2.40%   1.64%   0.52%
+
+2. ACCURATE PREDICTIONS (MAE < 1 ms): CONSEQUENTIAL RATE BY D2 DECISION MARGIN
+   baseline               [0,0.25) 10.46% (n=870); [0.25,0.5) 6.72% (n=491); [0.5,1) 0.90% (n=1444); [1,2.5) 0.00% (n=4335); [2.5,inf) 0.00% (n=6147)
+   activation_priority    [0,0.25) 15.44% (n=706); [0.25,0.5) 7.01% (n=542); [0.5,1) 2.52% (n=1232); [1,2.5) 0.00% (n=3585); [2.5,inf) 0.00% (n=7222)
+   pacing_limit_20        [0,0.25) 10.46% (n=870); [0.25,0.5) 6.72% (n=491); [0.5,1) 0.90% (n=1444); [1,2.5) 0.00% (n=4335); [2.5,inf) 0.00% (n=6147)
+   pacing_limit_30        [0,0.25) 10.46% (n=870); [0.25,0.5) 6.72% (n=491); [0.5,1) 0.90% (n=1444); [1,2.5) 0.00% (n=4335); [2.5,inf) 0.00% (n=6147)
+   activation_limit_170   [0,0.25) 10.59% (n=850); [0.25,0.5) 6.70% (n=448); [0.5,1) 0.97% (n=1439); [1,2.5) 0.00% (n=4211); [2.5,inf) 0.00% (n=6339)
+   activation_limit_180   [0,0.25) 11.52% (n=920); [0.25,0.5) 6.76% (n=518); [0.5,1) 0.82% (n=1472); [1,2.5) 0.00% (n=4533); [2.5,inf) 0.00% (n=5844)
+
+3. CERTIFICATION (split-conformal bound from the calibration hearts)
+   rule / alpha / size: bound (ms) | coverage | certified | wrong overall | certified AND wrong
+   baseline             a=0.05 n=   8:  31.029 |   95.7% |   10.8% |  31.56% | 0 of 2500
+   baseline             a=0.05 n=  12:  11.995 |   96.0% |   29.3% |  12.60% | 0 of 2500
+   baseline             a=0.05 n=  16:   7.252 |   95.6% |   36.9% |   9.76% | 0 of 2500
+   baseline             a=0.05 n=  24:   5.015 |   96.4% |   41.3% |   3.88% | 0 of 2500
+   baseline             a=0.05 n=  32:   3.265 |   95.2% |   50.8% |   2.76% | 3 of 2500
+   baseline             a=0.05 n=  48:   2.235 |   96.0% |   63.9% |   1.88% | 2 of 2500
+   baseline             a=0.05 n=  64:   0.744 |   95.7% |   85.1% |   0.68% | 1 of 2500
+   baseline             a=0.10 n=   8:  20.410 |   89.8% |   20.9% |  31.56% | 3 of 2500
+   baseline             a=0.10 n=  12:   6.723 |   91.0% |   38.4% |  12.60% | 3 of 2500
+   baseline             a=0.10 n=  16:   3.912 |   89.6% |   44.4% |   9.76% | 0 of 2500
+   baseline             a=0.10 n=  24:   2.451 |   91.1% |   55.4% |   3.88% | 5 of 2500
+   baseline             a=0.10 n=  32:   1.405 |   89.2% |   71.8% |   2.76% | 9 of 2500
+   baseline             a=0.10 n=  48:   0.719 |   90.6% |   85.4% |   1.88% | 11 of 2500
+   baseline             a=0.10 n=  64:   0.263 |   91.1% |   93.2% |   0.68% | 3 of 2500
+   activation_priority  a=0.05 n=   8:  31.029 |   95.7% |   15.9% |  28.24% | 0 of 2500
+   activation_priority  a=0.05 n=  12:  11.995 |   96.0% |   37.7% |  11.72% | 0 of 2500
+   activation_priority  a=0.05 n=  16:   7.252 |   95.6% |   47.4% |   8.56% | 0 of 2500
+   activation_priority  a=0.05 n=  24:   5.015 |   96.4% |   50.7% |   4.48% | 0 of 2500
+   activation_priority  a=0.05 n=  32:   3.265 |   95.2% |   57.8% |   2.60% | 2 of 2500
+   activation_priority  a=0.05 n=  48:   2.235 |   96.0% |   69.1% |   1.16% | 3 of 2500
+   activation_priority  a=0.05 n=  64:   0.744 |   95.7% |   86.8% |   0.28% | 2 of 2500
+   activation_priority  a=0.10 n=   8:  20.410 |   89.8% |   28.5% |  28.24% | 2 of 2500
+   activation_priority  a=0.10 n=  12:   6.723 |   91.0% |   47.7% |  11.72% | 0 of 2500
+   activation_priority  a=0.10 n=  16:   3.912 |   89.6% |   52.8% |   8.56% | 0 of 2500
+   activation_priority  a=0.10 n=  24:   2.451 |   91.1% |   61.0% |   4.48% | 2 of 2500
+   activation_priority  a=0.10 n=  32:   1.405 |   89.2% |   75.4% |   2.60% | 9 of 2500
+   activation_priority  a=0.10 n=  48:   0.719 |   90.6% |   86.8% |   1.16% | 9 of 2500
+   activation_priority  a=0.10 n=  64:   0.263 |   91.1% |   95.2% |   0.28% | 4 of 2500
+
+Definitions: 'certified' = the decision provably cannot change for any true sequence
+within the conformal bound of the prediction; 'certified AND wrong' should be rare
+(at most about alpha) because it requires the bound to fail for that heart.

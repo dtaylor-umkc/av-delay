@@ -1,0 +1,89 @@
+{
+ "mode": "full",
+ "training_sizes": [
+  8,
+  12,
+  16,
+  24,
+  32,
+  48,
+  64,
+  128
+ ],
+ "repetitions": 10,
+ "evaluation_hearts": 1000,
+ "output": "paper1_v05_full_results",
+ "damping_bounds_log_uniform": [
+  3.0,
+  30.0
+ ],
+ "coupling_bounds_uniform": [
+  0.18,
+  0.32
+ ],
+ "random_seed": 50500,
+ "candidate_factor": 1.5,
+ "policy": {
+  "delays_ms": [
+   120.0,
+   125.0,
+   130.0,
+   135.0,
+   140.0,
+   145.0,
+   150.0,
+   155.0,
+   160.0,
+   165.0,
+   170.0,
+   175.0,
+   180.0,
+   185.0,
+   190.0,
+   195.0,
+   200.0
+  ],
+  "maximum_pacing_fraction": 0.25,
+  "maximum_mean_activation_ms": 175.0,
+  "pacing_weight": 0.5,
+  "activation_reference_ms": 200.0
+ },
+ "mae_bin_edges_ms": [
+  "0.0",
+  "1.0",
+  "2.0",
+  "5.0",
+  "10.0",
+  "20.0",
+  "inf"
+ ],
+ "bootstrap_replicates": 2000,
+ "fom": {
+  "fom_version": "v05",
+  "initial_state": [
+   0.1,
+   0.1,
+   -0.1,
+   0.1
+  ],
+  "discard_before": 80.0,
+  "beats_required": 200,
+  "end_time": 1700.0,
+  "solver": {
+   "method": "BDF",
+   "rtol": 1e-08,
+   "atol": 1e-10,
+   "max_step": 0.04
+  },
+  "wobble_amplitude": 0.005,
+  "wobble_seed": 20261120,
+  "wobble_components": 5,
+  "wobble_period_range": [
+   20.0,
+   150.0
+  ]
+ },
+ "population": "independent draws; conditional on strict 1:1 conduction",
+ "gp": "p09: C*RBF(ARD), normalize_y, alpha=1e-8, log(alpha_V) input",
+ "gp_optimizer_restarts": 5
+}

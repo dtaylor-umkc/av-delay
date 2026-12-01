@@ -1,0 +1,18 @@
+repetition,training_size,fit_seconds,kernel,amplitude,length_scale_log_alpha,length_scale_coupling,log_marginal_likelihood,warning_count,hyperparameter_at_bound,warnings
+3,8,0.107,"1.3**2 * RBF(length_scale=[0.464, 1e+03])",1.6845487304239752,0.46357148143640003,999.9999999999998,-2092.31830865645,1,1,ConvergenceWarning: The optimal value found for dimension 1 of parameter k2__length_scale is close to the specified upper bound 1000.0. Incr
+3,16,0.281,"4.04**2 * RBF(length_scale=[1.62, 4.38])",16.30463871325798,1.62472695539392,4.381534347594742,-149.68360553473127,0,0,
+3,32,1.16,"5.49**2 * RBF(length_scale=[1.51, 3.57])",30.143539800374132,1.5145783020366486,3.573156018938916,10121.733188243485,2,0,"ConvergenceWarning: lbfgs failed to converge after 14 iteration(s) (status=2):
+ABNORMAL: 
+
+You might also want to scale the data as shown in | ConvergenceWarning: lbfgs failed to converge after 33 iteration(s) (status=2):
+ABNORMAL: 
+
+You might also want to scale the data as shown in"
+3,64,2.678,"2.47**2 * RBF(length_scale=[0.885, 1.78])",6.079832130454157,0.8852442654511409,1.7825972796459915,30678.349748684548,1,0,"ConvergenceWarning: lbfgs failed to converge after 16 iteration(s) (status=2):
+ABNORMAL: 
+
+You might also want to scale the data as shown in"
+3,128,16.831,"2.23**2 * RBF(length_scale=[0.728, 1.48])",4.9598120580374445,0.7279759627475383,1.4776505782658838,101012.66908346009,2,0,"ConvergenceWarning: lbfgs failed to converge after 19 iteration(s) (status=2):
+ABNORMAL: 
+
+You might also want to scale the data as shown in"

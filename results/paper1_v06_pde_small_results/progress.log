@@ -1,0 +1,48 @@
+[elapsed 0s] Paper 1 V06 (PDE) SMALL run started: 2 repetitions, training sizes (8, 12, 16, 24, 32), 100 evaluation and 50 calibration hearts, 6 workers
+[elapsed 0s] 0a Analytic Jacobian vs finite differences: max relative difference 1.2e-07  [PASS]
+[elapsed 80s] 0b One-point PDE code reproduces the ODE: max |AV difference| = 1.7e-05 ms, 2.0e-05 ms  [PASS]
+[elapsed 80s] 0c Pilot: 12 hearts x 5 values of D at 41 points
+[elapsed 295s]    Chosen: D = 0.3 (median conduction time 25.1 ms, target 45 ms)
+[elapsed 317s] 0d Mesh convergence: FAIL
+[elapsed 331s] 0e Stiffness index computed
+[elapsed 331s] WARNING: at least one verification check FAILED (see verification_report.txt).
+[elapsed 331s] 0f FULL-run forecast: about 1.2 h on 6 workers (806 new PDE solves at 22 s each, plus about 0.3 h of GP fitting and analysis). To shorten it, reduce 'evaluation_hearts' or 'calibration_hearts' in MODES['full'].
+[elapsed 331s] PDE evaluation set : need 100 accepted hearts
+[elapsed 430s]     PDE: 24/100 accepted, 24 attempted, elapsed 99s
+[elapsed 527s]     PDE: 48/100 accepted, 48 attempted, elapsed 195s
+[elapsed 629s]     PDE: 72/100 accepted, 72 attempted, elapsed 298s
+[elapsed 730s]     PDE: 96/100 accepted, 96 attempted, elapsed 399s
+[elapsed 831s]     PDE: 100/100 accepted, 120 attempted, elapsed 500s
+[elapsed 831s] PDE evaluation set done (0 of 120 candidates rejected)
+[elapsed 831s] PDE calibration set : need 50 accepted hearts
+[elapsed 923s]     PDE: 24/50 accepted, 24 attempted, elapsed 91s
+[elapsed 1,030s]     PDE: 48/50 accepted, 48 attempted, elapsed 199s
+[elapsed 1,130s]     PDE: 50/50 accepted, 72 attempted, elapsed 299s
+[elapsed 1,130s] PDE calibration set done (0 of 72 candidates rejected)
+[elapsed 1,130s] PDE training set 1: need 32 accepted hearts
+[elapsed 1,230s]     PDE: 24/32 accepted, 24 attempted, elapsed 100s
+[elapsed 1,325s]     PDE: 32/32 accepted, 48 attempted, elapsed 195s
+[elapsed 1,325s] PDE training set done (0 of 48 candidates rejected)
+[elapsed 1,325s] Rep 1, size 8: GP fitted in 0.09s; mean MAE 3.836 ms; warnings 0; lower-bound collapse False
+[elapsed 1,325s] Rep 1, size 12: GP fitted in 0.307s; mean MAE 0.660 ms; warnings 0; lower-bound collapse False
+[elapsed 1,326s] Rep 1, size 16: GP fitted in 0.394s; mean MAE 0.817 ms; warnings 0; lower-bound collapse False
+[elapsed 1,326s] Rep 1, size 24: GP fitted in 0.505s; mean MAE 0.893 ms; warnings 1; lower-bound collapse False
+[elapsed 1,327s] Rep 1, size 32: GP fitted in 0.627s; mean MAE 0.498 ms; warnings 0; lower-bound collapse False
+[elapsed 1,327s] Repetition 1 complete (500 case comparisons)
+[elapsed 1,327s] PDE training set 2: need 32 accepted hearts
+[elapsed 1,434s]     PDE: 24/32 accepted, 24 attempted, elapsed 107s
+[elapsed 1,528s]     PDE: 32/32 accepted, 48 attempted, elapsed 200s
+[elapsed 1,528s] PDE training set done (0 of 48 candidates rejected)
+[elapsed 1,528s] Rep 2, size 8: GP fitted in 0.139s; mean MAE 3.707 ms; warnings 0; lower-bound collapse False
+[elapsed 1,528s] Rep 2, size 12: GP fitted in 0.399s; mean MAE 0.976 ms; warnings 1; lower-bound collapse False
+[elapsed 1,529s] Rep 2, size 16: GP fitted in 0.409s; mean MAE 0.574 ms; warnings 0; lower-bound collapse False
+[elapsed 1,530s] Rep 2, size 24: GP fitted in 0.795s; mean MAE 0.239 ms; warnings 1; lower-bound collapse False
+[elapsed 1,531s] Rep 2, size 32: GP fitted in 0.912s; mean MAE 0.118 ms; warnings 1; lower-bound collapse False
+[elapsed 1,531s] Repetition 2 complete (500 case comparisons)
+[elapsed 1,531s] Summarizing results
+[elapsed 1,531s] Decision analysis (PDE): margins of 100 FOM sequences under 6 rules
+[elapsed 1,532s] Decision analysis (PDE): 10 GP fits x 6 rules (decisions and certification)
+[elapsed 1,533s]     10/10 fits analysed
+[elapsed 1,533s] Decision analysis (PDE): done
+[elapsed 1,536s] Summaries, report.txt and figures written
+[elapsed 1,536s] Experiment complete

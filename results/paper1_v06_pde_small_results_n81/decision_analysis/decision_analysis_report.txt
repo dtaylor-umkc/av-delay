@@ -1,0 +1,45 @@
+DECISION-RULE AND CERTIFICATION ANALYSIS (PDE)
+
+1. CONSEQUENTIAL D2 DISAGREEMENT BY RULE AND TRAINING SIZE (mean over repetitions)
+   rule                           8      12      16      24      32
+   baseline                  12.00%   2.50%   0.50%   1.00%   3.00%
+   activation_priority       20.50%   6.50%   6.50%   5.50%   4.00%
+   pacing_limit_20           12.00%   2.50%   0.50%   1.00%   3.00%
+   pacing_limit_30           12.00%   2.50%   0.50%   1.00%   3.00%
+   activation_limit_170      12.00%   1.50%   1.00%   2.00%   3.50%
+   activation_limit_180      10.50%   3.00%   0.50%   1.50%   3.50%
+
+2. ACCURATE PREDICTIONS (MAE < 1 ms): CONSEQUENTIAL RATE BY D2 DECISION MARGIN
+   baseline               [0,0.25) 7.25% (n=69); [0.25,0.5) 15.38% (n=13); [0.5,1) 3.88% (n=103); [1,2.5) 0.00% (n=202); [2.5,inf) 0.00% (n=329)
+   activation_priority    [0,0.25) 25.64% (n=39); [0.25,0.5) 13.04% (n=23); [0.5,1) 5.45% (n=110); [1,2.5) 0.00% (n=164); [2.5,inf) 0.00% (n=380)
+   pacing_limit_20        [0,0.25) 7.25% (n=69); [0.25,0.5) 15.38% (n=13); [0.5,1) 3.88% (n=103); [1,2.5) 0.00% (n=202); [2.5,inf) 0.00% (n=329)
+   pacing_limit_30        [0,0.25) 7.25% (n=69); [0.25,0.5) 15.38% (n=13); [0.5,1) 3.88% (n=103); [1,2.5) 0.00% (n=202); [2.5,inf) 0.00% (n=329)
+   activation_limit_170   [0,0.25) 7.25% (n=69); [0.25,0.5) 0.00% (n=8); [0.5,1) 3.67% (n=109); [1,2.5) 0.00% (n=201); [2.5,inf) 0.00% (n=329)
+   activation_limit_180   [0,0.25) 9.33% (n=75); [0.25,0.5) 15.38% (n=13); [0.5,1) 3.88% (n=103); [1,2.5) 0.00% (n=202); [2.5,inf) 0.00% (n=323)
+
+3. CERTIFICATION (split-conformal bound from the calibration hearts)
+   rule / alpha / size: bound (ms) | coverage | certified | wrong overall | certified AND wrong
+   baseline             a=0.05 n=   8:  22.261 |   97.0% |   16.5% |  22.50% | 0 of 200
+   baseline             a=0.05 n=  12:   9.571 |   97.0% |   33.5% |   6.50% | 0 of 200
+   baseline             a=0.05 n=  16:   5.865 |   94.0% |   41.5% |   8.50% | 0 of 200
+   baseline             a=0.05 n=  24:   4.814 |   96.0% |   45.0% |   2.00% | 0 of 200
+   baseline             a=0.05 n=  32:   3.111 |   96.5% |   51.5% |   3.00% | 0 of 200
+   baseline             a=0.10 n=   8:  12.804 |   91.5% |   29.0% |  22.50% | 0 of 200
+   baseline             a=0.10 n=  12:   5.025 |   93.5% |   43.5% |   6.50% | 0 of 200
+   baseline             a=0.10 n=  16:   2.691 |   87.5% |   49.5% |   8.50% | 1 of 200
+   baseline             a=0.10 n=  24:   1.872 |   87.0% |   59.0% |   2.00% | 0 of 200
+   baseline             a=0.10 n=  32:   1.046 |   85.5% |   76.0% |   3.00% | 1 of 200
+   activation_priority  a=0.05 n=   8:  22.261 |   97.0% |   23.0% |  22.00% | 0 of 200
+   activation_priority  a=0.05 n=  12:   9.571 |   97.0% |   45.0% |   6.50% | 0 of 200
+   activation_priority  a=0.05 n=  16:   5.865 |   94.0% |   51.0% |   6.50% | 0 of 200
+   activation_priority  a=0.05 n=  24:   4.814 |   96.0% |   53.5% |   5.50% | 0 of 200
+   activation_priority  a=0.05 n=  32:   3.111 |   96.5% |   58.5% |   4.00% | 0 of 200
+   activation_priority  a=0.10 n=   8:  12.804 |   91.5% |   38.0% |  22.00% | 0 of 200
+   activation_priority  a=0.10 n=  12:   5.025 |   93.5% |   53.5% |   6.50% | 0 of 200
+   activation_priority  a=0.10 n=  16:   2.691 |   87.5% |   56.0% |   6.50% | 0 of 200
+   activation_priority  a=0.10 n=  24:   1.872 |   87.0% |   64.5% |   5.50% | 0 of 200
+   activation_priority  a=0.10 n=  32:   1.046 |   85.5% |   81.0% |   4.00% | 2 of 200
+
+Definitions: 'certified' = the decision provably cannot change for any true sequence
+within the conformal bound of the prediction; 'certified AND wrong' should be rare
+(at most about alpha) because it requires the bound to fail for that heart.

@@ -1,0 +1,27 @@
+repetition,training_size,fit_seconds,kernel,amplitude,length_scale_log_alpha,length_scale_coupling,log_marginal_likelihood,warning_count,hyperparameter_at_bound,warnings
+8,8,0.099,"1.55**2 * RBF(length_scale=[1.1, 4.68])",2.4068961057806617,1.0957147537587024,4.682234291553294,-1453.8964488593142,0,0,
+8,12,0.129,"2.31**2 * RBF(length_scale=[1.33, 6.97])",5.329073352276426,1.334836750156156,6.972064439952032,-488.63433084504493,0,0,
+8,16,0.263,"1.96**2 * RBF(length_scale=[1.11, 3.84])",3.846160575197497,1.110273410258953,3.837218075458413,-30.552083876603565,0,0,
+8,24,0.5,"2.59**2 * RBF(length_scale=[1.07, 5.17])",6.72518194660701,1.0712483674873203,5.168044606880302,4486.660941727758,0,0,
+8,32,0.669,"3**2 * RBF(length_scale=[1.21, 3.26])",8.978572019623929,1.2087042938172905,3.260049591949207,9564.62023576299,0,0,
+8,48,1.884,"3.03**2 * RBF(length_scale=[0.946, 3.63])",9.16899882256359,0.9458608575028568,3.6319405672586154,24213.819444800996,3,0,"ConvergenceWarning: lbfgs failed to converge after 12 iteration(s) (status=2):
+ABNORMAL: 
+
+You might also want to scale the data as shown in | ConvergenceWarning: lbfgs failed to converge after 14 iteration(s) (status=2):
+ABNORMAL: 
+
+You might also want to scale the data as shown in | ConvergenceWarning: lbfgs failed to converge after 18 iteration(s) (status=2):
+ABNORMAL: 
+
+You might also want to scale the data as shown in"
+8,64,2.634,"3.19**2 * RBF(length_scale=[0.997, 2.7])",10.146002658155009,0.9968732996948543,2.7018112971059516,41286.83725539175,2,0,"ConvergenceWarning: lbfgs failed to converge after 14 iteration(s) (status=2):
+ABNORMAL: 
+
+You might also want to scale the data as shown in | ConvergenceWarning: lbfgs failed to converge after 17 iteration(s) (status=2):
+ABNORMAL: 
+
+You might also want to scale the data as shown in"
+8,128,14.663,"2.34**2 * RBF(length_scale=[0.739, 1.68])",5.486174080878268,0.7387414084206665,1.6763613631512482,107426.70107003339,1,0,"ConvergenceWarning: lbfgs failed to converge after 22 iteration(s) (status=2):
+ABNORMAL: 
+
+You might also want to scale the data as shown in"

@@ -1,0 +1,26 @@
+quantity,value
+evaluation hearts,100
+fraction with no acceptable delay (FOM),0.09
+fraction with all 17 delays acceptable (FOM),0.47
+fraction with a restricted acceptable set (FOM),0.44
+median within-heart AV SD (ms),5.430969228685526
+median heart-mean AV (ms),116.25084664866898
+5th-95th pct of heart-mean AV (ms),71.6-192.9
+FOM preferred delay 120 ms (fraction of feasible),0.4835164835164835
+FOM preferred delay 125 ms (fraction of feasible),0.03296703296703297
+FOM preferred delay 130 ms (fraction of feasible),0.07692307692307693
+FOM preferred delay 135 ms (fraction of feasible),0.03296703296703297
+FOM preferred delay 140 ms (fraction of feasible),0.03296703296703297
+FOM preferred delay 145 ms (fraction of feasible),0.10989010989010989
+FOM preferred delay 150 ms (fraction of feasible),0.03296703296703297
+FOM preferred delay 155 ms (fraction of feasible),0.01098901098901099
+FOM preferred delay 160 ms (fraction of feasible),0.054945054945054944
+FOM preferred delay 165 ms (fraction of feasible),0.02197802197802198
+FOM preferred delay 170 ms (fraction of feasible),0.02197802197802198
+FOM preferred delay 175 ms (fraction of feasible),0.054945054945054944
+FOM preferred delay 180 ms (fraction of feasible),0.02197802197802198
+FOM preferred delay 185 ms (fraction of feasible),0.01098901098901099
+FOM preferred delay 190 ms (fraction of feasible),0.0
+FOM preferred delay 195 ms (fraction of feasible),0.0
+FOM preferred delay 200 ms (fraction of feasible),0.0
+median conduction time across the fiber (ms),29.25923102595199
