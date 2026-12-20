@@ -1,0 +1,40 @@
+IC/BC sensitivity, SMALL run
+============================================================
+
+PDE: 8 patients (81 points, D = 0.3); ODE: 8 patients. Reference: the published intervals.
+Baseline re-solved: largest difference from the published intervals 0.00e+00 ms (PDE), 0.00e+00 ms (ODE, 3 patients).
+Gradient scale G (largest |dx/ds|): median 0.90, range 0.65-1.13.
+
+Per perturbation: patients losing one-to-one conduction; largest AV change per patient
+(median / 95th percentile / maximum, ms); D2 changes (baseline rule; all rules: max over rules);
+D1 changes (baseline rule); D3 on these patients; GP consequential rate vs perturbed FOM
+(all comparisons, and MAE < 1 ms) against the rate vs the unperturbed (published) FOM.
+
+PDE baseline               lost  0  dAV 0.0000/0.0000/0.0000  D2  0 (all rules  0)  D1  0  D3 200 ms p=0.875 (unperturbed 200, 0.875)  GP conseq. 3.93% (unperturbed 3.93%), MAE<1: 0.00% (unperturbed 0.00%)
+PDE ic_scale_-5pct         lost  0  dAV 0.2229/1.4147/1.6292  D2  0 (all rules  0)  D1  0  D3 200 ms p=0.875 (unperturbed 200, 0.875)  GP conseq. 3.93% (unperturbed 3.93%), MAE<1: 0.00% (unperturbed 0.00%)
+PDE ic_scale_-1pct         lost  0  dAV 0.0411/0.2600/0.2996  D2  0 (all rules  0)  D1  0  D3 200 ms p=0.875 (unperturbed 200, 0.875)  GP conseq. 3.93% (unperturbed 3.93%), MAE<1: 0.00% (unperturbed 0.00%)
+PDE ic_scale_+1pct         lost  0  dAV 0.0395/0.2496/0.2878  D2  0 (all rules  0)  D1  0  D3 200 ms p=0.875 (unperturbed 200, 0.875)  GP conseq. 3.93% (unperturbed 3.93%), MAE<1: 0.00% (unperturbed 0.00%)
+PDE ic_scale_+5pct         lost  0  dAV 0.1826/1.1551/1.3328  D2  0 (all rules  0)  D1  0  D3 200 ms p=0.875 (unperturbed 200, 0.875)  GP conseq. 3.93% (unperturbed 3.93%), MAE<1: 0.00% (unperturbed 0.00%)
+PDE ic_profile_+1pct       lost  0  dAV 0.0048/0.0124/0.0136  D2  0 (all rules  0)  D1  0  D3 200 ms p=0.875 (unperturbed 200, 0.875)  GP conseq. 3.93% (unperturbed 3.93%), MAE<1: 0.00% (unperturbed 0.00%)
+PDE ic_profile_+5pct       lost  0  dAV 0.0243/0.0622/0.0684  D2  0 (all rules  0)  D1  0  D3 200 ms p=0.875 (unperturbed 200, 0.875)  GP conseq. 3.93% (unperturbed 3.93%), MAE<1: 0.00% (unperturbed 0.00%)
+PDE bc_flux_far_-5pct      lost  0  dAV 0.4465/0.5060/0.5192  D2  0 (all rules  0)  D1  0  D3 200 ms p=0.875 (unperturbed 200, 0.875)  GP conseq. 3.93% (unperturbed 3.93%), MAE<1: 0.00% (unperturbed 0.00%)
+PDE bc_flux_far_-1pct      lost  0  dAV 0.0886/0.0977/0.0993  D2  0 (all rules  0)  D1  0  D3 200 ms p=0.875 (unperturbed 200, 0.875)  GP conseq. 3.93% (unperturbed 3.93%), MAE<1: 0.00% (unperturbed 0.00%)
+PDE bc_flux_far_+1pct      lost  0  dAV 0.0881/0.0961/0.0971  D2  0 (all rules  0)  D1  0  D3 200 ms p=0.875 (unperturbed 200, 0.875)  GP conseq. 3.93% (unperturbed 3.93%), MAE<1: 0.00% (unperturbed 0.00%)
+PDE bc_flux_far_+5pct      lost  0  dAV 0.4361/0.4644/0.4645  D2  0 (all rules  0)  D1  0  D3 200 ms p=0.875 (unperturbed 200, 0.875)  GP conseq. 3.93% (unperturbed 3.93%), MAE<1: 0.00% (unperturbed 0.00%)
+PDE bc_flux_near_-5pct     lost  0  dAV 0.0918/0.3427/0.4168  D2  0 (all rules  0)  D1  0  D3 200 ms p=0.875 (unperturbed 200, 0.875)  GP conseq. 3.93% (unperturbed 3.93%), MAE<1: 0.00% (unperturbed 0.00%)
+PDE bc_flux_near_-1pct     lost  0  dAV 0.0163/0.0638/0.0767  D2  0 (all rules  0)  D1  0  D3 200 ms p=0.875 (unperturbed 200, 0.875)  GP conseq. 3.93% (unperturbed 3.93%), MAE<1: 0.00% (unperturbed 0.00%)
+PDE bc_flux_near_+1pct     lost  0  dAV 0.0153/0.0614/0.0732  D2  0 (all rules  0)  D1  0  D3 200 ms p=0.875 (unperturbed 200, 0.875)  GP conseq. 3.93% (unperturbed 3.93%), MAE<1: 0.00% (unperturbed 0.00%)
+PDE bc_flux_near_+5pct     lost  0  dAV 0.0660/0.2815/0.3303  D2  0 (all rules  0)  D1  0  D3 200 ms p=0.875 (unperturbed 200, 0.875)  GP conseq. 3.93% (unperturbed 3.93%), MAE<1: 0.00% (unperturbed 0.00%)
+PDE junction_-5pct         lost  0  dAV 0.7564/1.0916/1.2165  D2  0 (all rules  0)  D1  0  D3 200 ms p=0.875 (unperturbed 200, 0.875)  GP conseq. 3.93% (unperturbed 3.93%), MAE<1: 0.00% (unperturbed 0.00%)
+PDE junction_-1pct         lost  0  dAV 0.0635/0.0952/0.1056  D2  0 (all rules  0)  D1  0  D3 200 ms p=0.875 (unperturbed 200, 0.875)  GP conseq. 3.93% (unperturbed 3.93%), MAE<1: 0.00% (unperturbed 0.00%)
+PDE junction_+1pct         lost  0  dAV 0.0489/0.0742/0.0835  D2  0 (all rules  0)  D1  0  D3 200 ms p=0.875 (unperturbed 200, 0.875)  GP conseq. 3.93% (unperturbed 3.93%), MAE<1: 0.00% (unperturbed 0.00%)
+PDE junction_+5pct         lost  0  dAV 0.1623/0.2594/0.2885  D2  0 (all rules  0)  D1  0  D3 200 ms p=0.875 (unperturbed 200, 0.875)  GP conseq. 3.93% (unperturbed 3.93%), MAE<1: 0.00% (unperturbed 0.00%)
+ODE ic_scale_-5pct         lost  0  dAV 0.1799/1.4220/1.7796  D2  0 (all rules  0)  D1  0  D3 185 ms p=0.875 (unperturbed 185, 0.875)  GP conseq. 7.50% (unperturbed 7.50%), MAE<1: 0.00% (unperturbed 0.00%)
+ODE ic_scale_-1pct         lost  0  dAV 0.0333/0.2602/0.3253  D2  0 (all rules  0)  D1  0  D3 185 ms p=0.875 (unperturbed 185, 0.875)  GP conseq. 7.50% (unperturbed 7.50%), MAE<1: 0.00% (unperturbed 0.00%)
+ODE ic_scale_+1pct         lost  0  dAV 0.0322/0.2494/0.3117  D2  0 (all rules  0)  D1  0  D3 185 ms p=0.875 (unperturbed 185, 0.875)  GP conseq. 7.50% (unperturbed 7.50%), MAE<1: 0.00% (unperturbed 0.00%)
+ODE ic_scale_+5pct         lost  0  dAV 0.1509/1.1505/1.4370  D2  0 (all rules  0)  D1  0  D3 185 ms p=0.875 (unperturbed 185, 0.875)  GP conseq. 7.50% (unperturbed 7.50%), MAE<1: 0.00% (unperturbed 0.00%)
+
+No D2 decision changed under any perturbation and rule.
+
+Elapsed: 0.21 h
+FULL-run forecast: about 2.3 h on 6 workers (1736 new solves at about 25 s each)

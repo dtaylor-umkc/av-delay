@@ -1,0 +1,191 @@
+{
+ "pde_hearts": [
+  324,
+  124,
+  474,
+  173,
+  231,
+  234,
+  249,
+  81
+ ],
+ "ode_hearts": [
+  200,
+  925,
+  291,
+  692,
+  183,
+  178,
+  647,
+  446
+ ],
+ "seed": 70700,
+ "epsilons": [
+  0.01,
+  0.05
+ ],
+ "gradient_scale": {
+  "324": 0.7939540293068892,
+  "124": 1.004490554674029,
+  "474": 1.1256046501804318,
+  "173": 0.9542282343620201,
+  "231": 0.6483309120400982,
+  "234": 0.7651175349909201,
+  "249": 0.8538512618353811,
+  "81": 0.9576646260872002
+ },
+ "pde_settings": {
+  "fom_version": "v06_pde",
+  "diffusion": 0.3,
+  "nodes": 81,
+  "fiber_length": 1.0,
+  "boundary": "no-flux",
+  "drive": "atrium -> near end (s=0)",
+  "initial_state": [
+   0.1,
+   0.1,
+   -0.1,
+   0.1
+  ],
+  "discard_before": 80.0,
+  "beats_required": 200,
+  "end_time": 1700.0,
+  "solver": {
+   "method": "BDF",
+   "rtol": 1e-08,
+   "atol": 1e-10,
+   "max_step": 0.04
+  },
+  "jacobian": "analytic sparse",
+  "wobble_amplitude": 0.005,
+  "wobble_seed": 20261120,
+  "wobble_components": 5,
+  "wobble_period_range": [
+   20.0,
+   150.0
+  ]
+ },
+ "pde_reproduction_max_ms": 0.0,
+ "ode_reproduction_max_ms": 0.0,
+ "perturbations_pde": [
+  {
+   "name": "baseline",
+   "kind": "baseline",
+   "eps": 0.0
+  },
+  {
+   "name": "ic_scale_-5pct",
+   "kind": "ic_scale",
+   "eps": -0.05
+  },
+  {
+   "name": "ic_scale_-1pct",
+   "kind": "ic_scale",
+   "eps": -0.01
+  },
+  {
+   "name": "ic_scale_+1pct",
+   "kind": "ic_scale",
+   "eps": 0.01
+  },
+  {
+   "name": "ic_scale_+5pct",
+   "kind": "ic_scale",
+   "eps": 0.05
+  },
+  {
+   "name": "ic_profile_+1pct",
+   "kind": "ic_profile",
+   "eps": 0.01
+  },
+  {
+   "name": "ic_profile_+5pct",
+   "kind": "ic_profile",
+   "eps": 0.05
+  },
+  {
+   "name": "bc_flux_far_-5pct",
+   "kind": "bc_flux_far",
+   "eps": -0.05
+  },
+  {
+   "name": "bc_flux_far_-1pct",
+   "kind": "bc_flux_far",
+   "eps": -0.01
+  },
+  {
+   "name": "bc_flux_far_+1pct",
+   "kind": "bc_flux_far",
+   "eps": 0.01
+  },
+  {
+   "name": "bc_flux_far_+5pct",
+   "kind": "bc_flux_far",
+   "eps": 0.05
+  },
+  {
+   "name": "bc_flux_near_-5pct",
+   "kind": "bc_flux_near",
+   "eps": -0.05
+  },
+  {
+   "name": "bc_flux_near_-1pct",
+   "kind": "bc_flux_near",
+   "eps": -0.01
+  },
+  {
+   "name": "bc_flux_near_+1pct",
+   "kind": "bc_flux_near",
+   "eps": 0.01
+  },
+  {
+   "name": "bc_flux_near_+5pct",
+   "kind": "bc_flux_near",
+   "eps": 0.05
+  },
+  {
+   "name": "junction_-5pct",
+   "kind": "junction",
+   "eps": -0.05
+  },
+  {
+   "name": "junction_-1pct",
+   "kind": "junction",
+   "eps": -0.01
+  },
+  {
+   "name": "junction_+1pct",
+   "kind": "junction",
+   "eps": 0.01
+  },
+  {
+   "name": "junction_+5pct",
+   "kind": "junction",
+   "eps": 0.05
+  }
+ ],
+ "perturbations_ode": [
+  {
+   "name": "ic_scale_-5pct",
+   "kind": "ic_scale",
+   "eps": -0.05
+  },
+  {
+   "name": "ic_scale_-1pct",
+   "kind": "ic_scale",
+   "eps": -0.01
+  },
+  {
+   "name": "ic_scale_+1pct",
+   "kind": "ic_scale",
+   "eps": 0.01
+  },
+  {
+   "name": "ic_scale_+5pct",
+   "kind": "ic_scale",
+   "eps": 0.05
+  }
+ ],
+ "gradient_window": 21.0,
+ "gradient_sample": 0.01
+}

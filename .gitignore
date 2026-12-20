@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+
+# Full-model simulation caches (large and regenerated automatically by the code)
+fom_cache_v05/
+fom_cache_v06/
+
+# Outputs of local re-runs inside /code (the published results are in /results)
+code/paper1_v05_small_results/
+code/paper1_v05_full_results/
+code/pilot_results/
+code/ode_decision_analysis/
+code/paper1_v06_pde_*/
+code/paper1_v06_ic_bc_sensitivity_*/
+code/ic_bc_sensitivity_cache/
+
+# LaTeX build files, if manuscripts are ever kept here
+*.aux
+*.log
+!results/**/*.log
+*.bbl
+*.blg
+*.out

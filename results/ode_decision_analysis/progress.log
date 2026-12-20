@@ -1,0 +1,13 @@
+[      0s] Loaded 1000 evaluation hearts, 10 repetitions, sizes [8, 12, 16, 24, 32, 48, 64, 128]
+[      1s] Decision analysis (ODE, Version 05 full run): margins of 1000 FOM sequences under 6 rules
+[      8s] Decision analysis (ODE, Version 05 full run): 80 GP fits x 6 rules (decisions and certification)
+[     16s]     10/80 fits analysed
+[     23s]     20/80 fits analysed
+[     30s]     30/80 fits analysed
+[     36s]     40/80 fits analysed
+[     43s]     50/80 fits analysed
+[     50s]     60/80 fits analysed
+[     58s]     70/80 fits analysed
+[     63s]     80/80 fits analysed
+[     74s] Decision analysis (ODE, Version 05 full run): done
+[     76s] Finished; results in ode_decision_analysis

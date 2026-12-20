@@ -1,0 +1,137 @@
+IC/BC sensitivity (FULL): 80 PDE and 100 ODE patients, 6 workers
+  PDE baseline re-solves
+    4/80 solves done (0.0 min)
+    8/80 solves done (0.0 min)
+    12/80 solves done (0.6 min)
+    16/80 solves done (0.8 min)
+    20/80 solves done (1.1 min)
+    24/80 solves done (1.3 min)
+    28/80 solves done (1.6 min)
+    32/80 solves done (2.1 min)
+    36/80 solves done (2.3 min)
+    40/80 solves done (2.5 min)
+    44/80 solves done (2.8 min)
+    48/80 solves done (3.0 min)
+    52/80 solves done (3.3 min)
+    56/80 solves done (3.7 min)
+    60/80 solves done (3.8 min)
+    64/80 solves done (4.1 min)
+    68/80 solves done (4.5 min)
+    72/80 solves done (4.7 min)
+    76/80 solves done (5.0 min)
+    80/80 solves done (5.2 min)
+  PDE perturbed solves: 1440
+    72/1440 solves done (0.0 min)
+    144/1440 solves done (0.0 min)
+    216/1440 solves done (5.4 min)
+    288/1440 solves done (10.2 min)
+    360/1440 solves done (15.4 min)
+    432/1440 solves done (20.1 min)
+    504/1440 solves done (25.6 min)
+    576/1440 solves done (31.0 min)
+    648/1440 solves done (36.5 min)
+    720/1440 solves done (41.2 min)
+    792/1440 solves done (46.2 min)
+    864/1440 solves done (51.2 min)
+    936/1440 solves done (55.7 min)
+    1008/1440 solves done (61.0 min)
+    1080/1440 solves done (66.0 min)
+    1152/1440 solves done (71.1 min)
+    1224/1440 solves done (75.8 min)
+    1296/1440 solves done (81.1 min)
+    1368/1440 solves done (86.1 min)
+    1440/1440 solves done (91.0 min)
+  ODE perturbed solves (and 3 baseline re-solves as a reproduction check)
+    20/403 solves done (0.0 min)
+    40/403 solves done (0.4 min)
+    60/403 solves done (1.6 min)
+    80/403 solves done (2.8 min)
+    100/403 solves done (4.0 min)
+    120/403 solves done (5.2 min)
+    140/403 solves done (6.4 min)
+    160/403 solves done (7.6 min)
+    180/403 solves done (9.1 min)
+    200/403 solves done (10.5 min)
+    220/403 solves done (11.9 min)
+    240/403 solves done (13.0 min)
+    260/403 solves done (14.2 min)
+    280/403 solves done (15.5 min)
+    300/403 solves done (16.6 min)
+    320/403 solves done (18.0 min)
+    340/403 solves done (19.1 min)
+    360/403 solves done (20.4 min)
+    380/403 solves done (21.5 min)
+    400/403 solves done (22.7 min)
+    403/403 solves done (22.9 min)
+  PDE baseline reproduction: largest difference from the published intervals 0.00e+00 ms over 80 patients
+  ODE baseline reproduction: largest difference 0.00e+00 ms over 3 patients
+  analysis
+IC/BC sensitivity, FULL run
+============================================================
+
+PDE: 80 patients (81 points, D = 0.3); ODE: 100 patients. Reference: the published intervals.
+Baseline re-solved: largest difference from the published intervals 0.00e+00 ms (PDE), 0.00e+00 ms (ODE, 3 patients).
+Gradient scale G (largest |dx/ds|): median 0.81, range 0.59-1.13.
+
+Per perturbation: patients losing one-to-one conduction; largest AV change per patient
+(median / 95th percentile / maximum, ms); D2 changes (baseline rule; all rules: max over rules);
+D1 changes (baseline rule); D3 on these patients; GP consequential rate vs perturbed FOM
+(all comparisons, and MAE < 1 ms) against the rate vs the unperturbed (published) FOM.
+
+PDE baseline               lost  0  dAV 0.0000/0.0000/0.0000  D2  0 (all rules  0)  D1  0  D3 200 ms p=0.912 (unperturbed 200, 0.912)  GP conseq. 4.04% (unperturbed 4.04%), MAE<1: 0.47% (unperturbed 0.47%)
+PDE ic_scale_-5pct         lost  0  dAV 0.2545/1.9886/5.9443  D2  0 (all rules  0)  D1  0  D3 200 ms p=0.912 (unperturbed 200, 0.912)  GP conseq. 4.04% (unperturbed 4.04%), MAE<1: 0.47% (unperturbed 0.47%)
+PDE ic_scale_-1pct         lost  0  dAV 0.0472/0.3657/1.1002  D2  0 (all rules  0)  D1  0  D3 200 ms p=0.912 (unperturbed 200, 0.912)  GP conseq. 4.04% (unperturbed 4.04%), MAE<1: 0.47% (unperturbed 0.47%)
+PDE ic_scale_+1pct         lost  0  dAV 0.0457/0.3513/1.0590  D2  0 (all rules  0)  D1  0  D3 200 ms p=0.912 (unperturbed 200, 0.912)  GP conseq. 4.04% (unperturbed 4.04%), MAE<1: 0.47% (unperturbed 0.47%)
+PDE ic_scale_+5pct         lost  0  dAV 0.2137/1.6265/4.9145  D2  0 (all rules  0)  D1  0  D3 200 ms p=0.912 (unperturbed 200, 0.912)  GP conseq. 4.04% (unperturbed 4.04%), MAE<1: 0.47% (unperturbed 0.47%)
+PDE ic_profile_+1pct       lost  0  dAV 0.0032/0.0166/0.0392  D2  0 (all rules  0)  D1  0  D3 200 ms p=0.912 (unperturbed 200, 0.912)  GP conseq. 4.04% (unperturbed 4.04%), MAE<1: 0.47% (unperturbed 0.47%)
+PDE ic_profile_+5pct       lost  0  dAV 0.0159/0.0834/0.1965  D2  0 (all rules  0)  D1  0  D3 200 ms p=0.912 (unperturbed 200, 0.912)  GP conseq. 4.04% (unperturbed 4.04%), MAE<1: 0.47% (unperturbed 0.47%)
+PDE bc_flux_far_-5pct      lost  0  dAV 0.4270/0.5035/0.5297  D2  1 (all rules  1)  D1  0  D3 200 ms p=0.912 (unperturbed 200, 0.912)  GP conseq. 4.96% (unperturbed 4.04%), MAE<1: 1.32% (unperturbed 0.47%)
+PDE bc_flux_far_-1pct      lost  0  dAV 0.0846/0.0987/0.1016  D2  0 (all rules  0)  D1  0  D3 200 ms p=0.912 (unperturbed 200, 0.912)  GP conseq. 4.04% (unperturbed 4.04%), MAE<1: 0.47% (unperturbed 0.47%)
+PDE bc_flux_far_+1pct      lost  0  dAV 0.0844/0.0977/0.0997  D2  0 (all rules  0)  D1  0  D3 200 ms p=0.912 (unperturbed 200, 0.912)  GP conseq. 4.04% (unperturbed 4.04%), MAE<1: 0.47% (unperturbed 0.47%)
+PDE bc_flux_far_+5pct      lost  0  dAV 0.4188/0.4777/0.4868  D2  0 (all rules  0)  D1  0  D3 200 ms p=0.912 (unperturbed 200, 0.912)  GP conseq. 4.04% (unperturbed 4.04%), MAE<1: 0.66% (unperturbed 0.47%)
+PDE bc_flux_near_-5pct     lost  0  dAV 0.0455/0.4068/1.0105  D2  0 (all rules  0)  D1  0  D3 200 ms p=0.912 (unperturbed 200, 0.912)  GP conseq. 4.04% (unperturbed 4.04%), MAE<1: 0.47% (unperturbed 0.47%)
+PDE bc_flux_near_-1pct     lost  0  dAV 0.0084/0.0768/0.1955  D2  0 (all rules  0)  D1  0  D3 200 ms p=0.912 (unperturbed 200, 0.912)  GP conseq. 4.04% (unperturbed 4.04%), MAE<1: 0.47% (unperturbed 0.47%)
+PDE bc_flux_near_+1pct     lost  0  dAV 0.0080/0.0751/0.1920  D2  0 (all rules  0)  D1  0  D3 200 ms p=0.912 (unperturbed 200, 0.912)  GP conseq. 4.04% (unperturbed 4.04%), MAE<1: 0.47% (unperturbed 0.47%)
+PDE bc_flux_near_+5pct     lost  0  dAV 0.0338/0.3640/0.9235  D2  0 (all rules  0)  D1  0  D3 200 ms p=0.912 (unperturbed 200, 0.912)  GP conseq. 4.04% (unperturbed 4.04%), MAE<1: 0.47% (unperturbed 0.47%)
+PDE junction_-5pct         lost  0  dAV 0.5416/1.3662/2.2586  D2  1 (all rules  1)  D1  0  D3 200 ms p=0.912 (unperturbed 200, 0.912)  GP conseq. 4.86% (unperturbed 4.04%), MAE<1: 1.21% (unperturbed 0.47%)
+PDE junction_-1pct         lost  0  dAV 0.0406/0.1193/0.2164  D2  0 (all rules  0)  D1  0  D3 200 ms p=0.912 (unperturbed 200, 0.912)  GP conseq. 4.04% (unperturbed 4.04%), MAE<1: 0.47% (unperturbed 0.47%)
+PDE junction_+1pct         lost  0  dAV 0.0305/0.0949/0.1794  D2  0 (all rules  0)  D1  0  D3 200 ms p=0.912 (unperturbed 200, 0.912)  GP conseq. 4.04% (unperturbed 4.04%), MAE<1: 0.47% (unperturbed 0.47%)
+PDE junction_+5pct         lost  0  dAV 0.1385/0.3312/0.6666  D2  0 (all rules  0)  D1  0  D3 200 ms p=0.912 (unperturbed 200, 0.912)  GP conseq. 4.04% (unperturbed 4.04%), MAE<1: 0.47% (unperturbed 0.47%)
+ODE ic_scale_-5pct         lost  0  dAV 0.1691/4.8567/12.7299  D2  2 (all rules  2)  D1  0  D3 200 ms p=0.940 (unperturbed 200, 0.940)  GP conseq. 9.18% (unperturbed 7.79%), MAE<1: 3.24% (unperturbed 1.60%)
+ODE ic_scale_-1pct         lost  0  dAV 0.0319/0.8799/2.2000  D2  0 (all rules  0)  D1  0  D3 200 ms p=0.940 (unperturbed 200, 0.940)  GP conseq. 7.79% (unperturbed 7.79%), MAE<1: 1.60% (unperturbed 1.60%)
+ODE ic_scale_+1pct         lost  0  dAV 0.0312/0.8395/2.0595  D2  0 (all rules  0)  D1  0  D3 200 ms p=0.940 (unperturbed 200, 0.940)  GP conseq. 7.79% (unperturbed 7.79%), MAE<1: 1.60% (unperturbed 1.60%)
+ODE ic_scale_+5pct         lost  0  dAV 0.1494/3.8323/9.1713  D2  2 (all rules  2)  D1  0  D3 200 ms p=0.940 (unperturbed 200, 0.940)  GP conseq. 7.21% (unperturbed 7.79%), MAE<1: 0.90% (unperturbed 1.60%)
+
+Decision changes (D2) and the decision margin of the published output:
+  PDE bc_flux_far_-5pct      heart   34 baseline               165.0 -> 170.0 ms, margin 0.131 ms, largest AV change 0.338 ms
+  PDE bc_flux_far_-5pct      heart   34 pacing_limit_20        165.0 -> 170.0 ms, margin 0.131 ms, largest AV change 0.338 ms
+  PDE bc_flux_far_-5pct      heart   34 pacing_limit_30        165.0 -> 170.0 ms, margin 0.131 ms, largest AV change 0.338 ms
+  PDE bc_flux_far_-5pct      heart   34 activation_limit_170   165.0 -> 170.0 ms, margin 0.131 ms, largest AV change 0.338 ms
+  PDE bc_flux_far_-5pct      heart   34 activation_limit_180   165.0 -> 170.0 ms, margin 0.131 ms, largest AV change 0.338 ms
+  PDE junction_-5pct         heart  272 baseline               140.0 -> 145.0 ms, margin 0.293 ms, largest AV change 0.911 ms
+  PDE junction_-5pct         heart  272 pacing_limit_20        140.0 -> 145.0 ms, margin 0.293 ms, largest AV change 0.911 ms
+  PDE junction_-5pct         heart  272 pacing_limit_30        140.0 -> 145.0 ms, margin 0.293 ms, largest AV change 0.911 ms
+  PDE junction_-5pct         heart  272 activation_limit_170   140.0 -> 145.0 ms, margin 0.293 ms, largest AV change 0.911 ms
+  PDE junction_-5pct         heart  272 activation_limit_180   140.0 -> 145.0 ms, margin 0.293 ms, largest AV change 0.911 ms
+  ODE ic_scale_-5pct         heart  860 baseline               150.0 -> 155.0 ms, margin 0.061 ms, largest AV change 0.254 ms
+  ODE ic_scale_-5pct         heart  860 pacing_limit_20        150.0 -> 155.0 ms, margin 0.061 ms, largest AV change 0.254 ms
+  ODE ic_scale_-5pct         heart  860 pacing_limit_30        150.0 -> 155.0 ms, margin 0.061 ms, largest AV change 0.254 ms
+  ODE ic_scale_-5pct         heart  860 activation_limit_170   150.0 -> 155.0 ms, margin 0.061 ms, largest AV change 0.254 ms
+  ODE ic_scale_-5pct         heart  860 activation_limit_180   150.0 -> 155.0 ms, margin 0.061 ms, largest AV change 0.254 ms
+  ODE ic_scale_-5pct         heart  712 baseline               140.0 -> 145.0 ms, margin 0.031 ms, largest AV change 0.102 ms
+  ODE ic_scale_-5pct         heart  712 pacing_limit_20        140.0 -> 145.0 ms, margin 0.031 ms, largest AV change 0.102 ms
+  ODE ic_scale_-5pct         heart  712 pacing_limit_30        140.0 -> 145.0 ms, margin 0.031 ms, largest AV change 0.102 ms
+  ODE ic_scale_-5pct         heart  712 activation_limit_170   140.0 -> 145.0 ms, margin 0.031 ms, largest AV change 0.102 ms
+  ODE ic_scale_-5pct         heart  712 activation_limit_180   140.0 -> 145.0 ms, margin 0.031 ms, largest AV change 0.102 ms
+  ODE ic_scale_+5pct         heart  302 baseline               155.0 -> 150.0 ms, margin 0.037 ms, largest AV change 0.104 ms
+  ODE ic_scale_+5pct         heart  302 pacing_limit_20        155.0 -> 150.0 ms, margin 0.037 ms, largest AV change 0.104 ms
+  ODE ic_scale_+5pct         heart  302 pacing_limit_30        155.0 -> 150.0 ms, margin 0.037 ms, largest AV change 0.104 ms
+  ODE ic_scale_+5pct         heart  302 activation_limit_170   155.0 -> 150.0 ms, margin 0.037 ms, largest AV change 0.104 ms
+  ODE ic_scale_+5pct         heart  302 activation_limit_180   155.0 -> 150.0 ms, margin 0.037 ms, largest AV change 0.104 ms
+  ODE ic_scale_+5pct         heart  598 baseline               155.0 -> 150.0 ms, margin 0.012 ms, largest AV change 0.086 ms
+  ODE ic_scale_+5pct         heart  598 pacing_limit_20        155.0 -> 150.0 ms, margin 0.012 ms, largest AV change 0.086 ms
+  ODE ic_scale_+5pct         heart  598 pacing_limit_30        155.0 -> 150.0 ms, margin 0.012 ms, largest AV change 0.086 ms
+  ODE ic_scale_+5pct         heart  598 activation_limit_170   155.0 -> 150.0 ms, margin 0.012 ms, largest AV change 0.086 ms
+  ODE ic_scale_+5pct         heart  598 activation_limit_180   155.0 -> 150.0 ms, margin 0.012 ms, largest AV change 0.086 ms
+
+Elapsed: 1.99 h

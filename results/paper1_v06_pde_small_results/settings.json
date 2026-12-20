@@ -1,0 +1,96 @@
+{
+ "mode": "small",
+ "training_sizes": [
+  8,
+  12,
+  16,
+  24,
+  32
+ ],
+ "repetitions": 2,
+ "evaluation_hearts": 100,
+ "calibration_hearts": 50,
+ "output": "paper1_v06_pde_small_results",
+ "damping_bounds_log_uniform": [
+  3.0,
+  30.0
+ ],
+ "coupling_bounds_uniform": [
+  0.18,
+  0.32
+ ],
+ "random_seed": 60600,
+ "candidate_factor": 1.5,
+ "policy": {
+  "delays_ms": [
+   120.0,
+   125.0,
+   130.0,
+   135.0,
+   140.0,
+   145.0,
+   150.0,
+   155.0,
+   160.0,
+   165.0,
+   170.0,
+   175.0,
+   180.0,
+   185.0,
+   190.0,
+   195.0,
+   200.0
+  ],
+  "maximum_pacing_fraction": 0.25,
+  "maximum_mean_activation_ms": 175.0,
+  "pacing_weight": 0.5,
+  "activation_reference_ms": 200.0
+ },
+ "fom": {
+  "fom_version": "v06_pde",
+  "diffusion": 0.3,
+  "nodes": 41,
+  "fiber_length": 1.0,
+  "boundary": "no-flux",
+  "drive": "atrium -> near end (s=0)",
+  "initial_state": [
+   0.1,
+   0.1,
+   -0.1,
+   0.1
+  ],
+  "discard_before": 80.0,
+  "beats_required": 200,
+  "end_time": 1700.0,
+  "solver": {
+   "method": "BDF",
+   "rtol": 1e-08,
+   "atol": 1e-10,
+   "max_step": 0.04
+  },
+  "jacobian": "analytic sparse",
+  "wobble_amplitude": 0.005,
+  "wobble_seed": 20261120,
+  "wobble_components": 5,
+  "wobble_period_range": [
+   20.0,
+   150.0
+  ]
+ },
+ "diffusion_candidates": [
+  0.01,
+  0.03,
+  0.1,
+  0.3,
+  1.0
+ ],
+ "pilot_hearts": 12,
+ "pilot_criteria": {
+  "min_one_to_one": 0.9,
+  "min_restricted": 0.25,
+  "min_conduction_ms": 5.0,
+  "target_conduction_ms": 45.0
+ },
+ "gp": "p09: C*RBF(ARD), normalize_y, alpha=1e-8, log(alpha_V) input",
+ "gp_optimizer_restarts": 5
+}

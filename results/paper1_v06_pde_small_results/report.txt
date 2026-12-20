@@ -1,0 +1,120 @@
+PAPER 1 - VERSION 06 (PDE: diffusive ventricular fiber, D = 0.3, 41 points) - SMALL RUN REPORT
+Total elapsed: 0.43 h
+Evaluation hearts: 100 accepted; 0 of 120 candidates rejected (strict 1:1 test)
+GP repetitions: 2; training sizes: [8, 12, 16, 24, 32]
+
+1. NUMERICAL ACCURACY AND DECISIONS BY TRAINING SIZE
+   (mean across repetitions; [min-max across repetitions])
+   size |      MAE (ms)        | any disagreement | consequential    | unacceptable | suboptimal | missed
+      8 |    3.77 [  3.71-  3.84] |  24.0% [ 20%- 28%] |  13.0% [  8%- 18%] |        3.5% |      7.5% |   2.0%
+     12 |    0.82 [  0.66-  0.98] |   6.5% [  6%-  7%] |   1.5% [  1%-  2%] |        0.0% |      1.5% |   0.0%
+     16 |    0.70 [  0.57-  0.82] |   6.5% [  4%-  9%] |   0.5% [  0%-  1%] |        0.0% |      0.5% |   0.0%
+     24 |    0.57 [  0.24-  0.89] |   2.5% [  2%-  3%] |   1.0% [  0%-  2%] |        0.0% |      1.0% |   0.0%
+     32 |    0.31 [  0.12-  0.50] |   3.5% [  1%-  6%] |   3.5% [  1%-  6%] |        0.0% |      3.5% |   0.0%
+
+2. DECISIONS WITHIN PRE-SPECIFIED ACCURACY STRATA (all training sizes pooled;
+   descriptive - cases share GP fits and hearts)
+   MAE stratum |  cases | fits | any disagreement | consequential | unacceptable | suboptimal | missed
+      0-1    ms |    717 |   10 |             2.5% |          1.3% |         0.0% |       1.3% |   0.0%
+      1-2    ms |     96 |   10 |            11.5% |          5.2% |         0.0% |       5.2% |   0.0%
+      2-5    ms |    124 |   10 |            23.4% |          9.7% |         0.0% |       9.7% |   0.0%
+      5-10   ms |     48 |    5 |            45.8% |         14.6% |         4.2% |       4.2% |   6.2%
+     10-20   ms |     14 |    2 |            35.7% |         35.7% |        28.6% |       0.0% |   7.1%
+     20-inf  ms |      1 |    1 |           100.0% |        100.0% |       100.0% |       0.0% |   0.0%
+
+3. ROBUST DECISION (Monte Carlo across evaluation hearts)
+   size | fits disagreeing | mean probability regret | regret CI excludes 0 | mean GP overstatement
+      8 |   0 of 2         |                   0.000 |   0 of 2           | -0.020
+     12 |   0 of 2         |                   0.000 |   0 of 2           | +0.000
+     16 |   0 of 2         |                   0.000 |   0 of 2           | +0.000
+     24 |   0 of 2         |                   0.000 |   0 of 2           | +0.000
+     32 |   0 of 2         |                   0.000 |   0 of 2           | +0.000
+
+4. FOM POPULATION (no GP involved)
+   evaluation hearts: 100
+   fraction with no acceptable delay (FOM): 0.09
+   fraction with all 17 delays acceptable (FOM): 0.47
+   fraction with a restricted acceptable set (FOM): 0.44
+   median within-heart AV SD (ms): 5.4393
+   median heart-mean AV (ms): 115.9322
+   5th-95th pct of heart-mean AV (ms): 71.1-192.8
+   median conduction time across the fiber (ms): 29.21
+
+Definitions: 'consequential' = unacceptable (GP delay violates a FOM constraint),
+suboptimal (FOM-acceptable but higher FOM cost) or missed (FOM has an acceptable
+delay; GP finds none). 'Different delay, equal cost' is a disagreement but not consequential.
+
+VERIFICATION OF THE PDE CODE AND MODEL
+
+0a Analytic Jacobian vs finite differences: max relative difference 1.2e-07  [PASS]
+0b One-point PDE code reproduces the ODE: max |AV difference| = 1.7e-05 ms, 2.0e-05 ms  [PASS]
+
+0c Choice of the diffusion coefficient D (pilot, rules fixed in advance)
+     D      one-to-one  restricted  median conduction  median mean AV  runtime/heart  passes
+     0.01          75%         33%           105.2 ms        121.5 ms        20.2 s   no
+     0.03          75%         22%            47.8 ms         66.3 ms        20.5 s   no
+      0.1          92%          0%            26.3 ms         65.3 ms        20.6 s   no
+      0.3         100%         42%            25.1 ms        114.5 ms        21.5 s   yes
+        1         100%         75%            18.4 ms        134.4 ms        22.0 s   yes
+   Chosen: D = 0.3 (median conduction time 25.1 ms, target 45 ms)
+
+0d Mesh convergence of the AV intervals (reference: 81 points)
+   heart alpha_V=8.52, K=0.203: max |AV - AV_81| = 1.397 ms (21 points), 0.419 ms (41 points)  [PASS]
+   heart alpha_V=7.68, K=0.285: max |AV - AV_81| = 2.101 ms (21 points), 0.636 ms (41 points)  [FAIL]
+   heart alpha_V=5.83, K=0.286: max |AV - AV_81| = 3.116 ms (21 points), 0.938 ms (41 points)  [FAIL]
+
+0e Stiffness index S = period x max|eigenvalue| (alpha_V=8.52, K=0.203)
+   ODE (1 point)  max|lambda| =        2.2   S =       15.2
+   21 points      max|lambda| =      482.0   S =     3381.8
+   41 points      max|lambda| =     1922.0   S =    13484.6
+   81 points      max|lambda| =     7682.0   S =    53895.9
+
+ALL CHECKS PASS: NO
+
+0f FULL-run forecast: about 1.2 h on 6 workers (806 new PDE solves at 22 s each, plus about 0.3 h of GP fitting and analysis). To shorten it, reduce 'evaluation_hearts' or 'calibration_hearts' in MODES['full'].
+
+DECISION-RULE AND CERTIFICATION ANALYSIS (PDE)
+
+1. CONSEQUENTIAL D2 DISAGREEMENT BY RULE AND TRAINING SIZE (mean over repetitions)
+   rule                           8      12      16      24      32
+   baseline                  13.00%   1.50%   0.50%   1.00%   3.50%
+   activation_priority       20.50%   6.00%   6.50%   4.50%   4.00%
+   pacing_limit_20           13.00%   1.50%   0.50%   1.00%   3.50%
+   pacing_limit_30           13.00%   1.50%   0.50%   1.00%   3.50%
+   activation_limit_170      13.50%   0.50%   1.00%   2.00%   4.00%
+   activation_limit_180      11.50%   2.00%   0.50%   1.50%   4.00%
+
+2. ACCURATE PREDICTIONS (MAE < 1 ms): CONSEQUENTIAL RATE BY D2 DECISION MARGIN
+   baseline               [0,0.25) 9.52% (n=63); [0.25,0.5) 6.45% (n=31); [0.5,1) 1.69% (n=59); [1,2.5) 0.00% (n=234); [2.5,inf) 0.00% (n=330)
+   activation_priority    [0,0.25) 14.29% (n=21); [0.25,0.5) 11.48% (n=61); [0.5,1) 6.67% (n=75); [1,2.5) 0.00% (n=179); [2.5,inf) 0.00% (n=381)
+   pacing_limit_20        [0,0.25) 9.52% (n=63); [0.25,0.5) 6.45% (n=31); [0.5,1) 1.69% (n=59); [1,2.5) 0.00% (n=234); [2.5,inf) 0.00% (n=330)
+   pacing_limit_30        [0,0.25) 9.52% (n=63); [0.25,0.5) 6.45% (n=31); [0.5,1) 1.69% (n=59); [1,2.5) 0.00% (n=234); [2.5,inf) 0.00% (n=330)
+   activation_limit_170   [0,0.25) 9.52% (n=63); [0.25,0.5) 0.00% (n=32); [0.5,1) 1.69% (n=59); [1,2.5) 0.00% (n=233); [2.5,inf) 0.00% (n=330)
+   activation_limit_180   [0,0.25) 11.59% (n=69); [0.25,0.5) 6.45% (n=31); [0.5,1) 1.69% (n=59); [1,2.5) 0.00% (n=234); [2.5,inf) 0.00% (n=324)
+
+3. CERTIFICATION (split-conformal bound from the calibration hearts)
+   rule / alpha / size: bound (ms) | coverage | certified | wrong overall | certified AND wrong
+   baseline             a=0.05 n=   8:  22.350 |   97.0% |   17.5% |  24.00% | 0 of 200
+   baseline             a=0.05 n=  12:   9.615 |   97.0% |   34.5% |   6.50% | 0 of 200
+   baseline             a=0.05 n=  16:   5.887 |   94.0% |   41.5% |   6.50% | 0 of 200
+   baseline             a=0.05 n=  24:   4.792 |   96.0% |   45.5% |   2.50% | 0 of 200
+   baseline             a=0.05 n=  32:   3.094 |   96.5% |   52.5% |   3.50% | 0 of 200
+   baseline             a=0.10 n=   8:  12.852 |   91.5% |   30.5% |  24.00% | 0 of 200
+   baseline             a=0.10 n=  12:   5.006 |   93.5% |   44.5% |   6.50% | 0 of 200
+   baseline             a=0.10 n=  16:   2.643 |   88.0% |   49.0% |   6.50% | 0 of 200
+   baseline             a=0.10 n=  24:   1.866 |   87.0% |   60.5% |   2.50% | 0 of 200
+   baseline             a=0.10 n=  32:   1.047 |   85.0% |   78.5% |   3.50% | 1 of 200
+   activation_priority  a=0.05 n=   8:  22.350 |   97.0% |   23.0% |  23.00% | 0 of 200
+   activation_priority  a=0.05 n=  12:   9.615 |   97.0% |   46.5% |   6.00% | 0 of 200
+   activation_priority  a=0.05 n=  16:   5.887 |   94.0% |   52.0% |   6.50% | 0 of 200
+   activation_priority  a=0.05 n=  24:   4.792 |   96.0% |   54.0% |   4.50% | 0 of 200
+   activation_priority  a=0.05 n=  32:   3.094 |   96.5% |   59.0% |   4.00% | 0 of 200
+   activation_priority  a=0.10 n=   8:  12.852 |   91.5% |   39.0% |  23.00% | 0 of 200
+   activation_priority  a=0.10 n=  12:   5.006 |   93.5% |   53.5% |   6.00% | 0 of 200
+   activation_priority  a=0.10 n=  16:   2.643 |   88.0% |   57.0% |   6.50% | 0 of 200
+   activation_priority  a=0.10 n=  24:   1.866 |   87.0% |   65.0% |   4.50% | 0 of 200
+   activation_priority  a=0.10 n=  32:   1.047 |   85.0% |   79.0% |   4.00% | 3 of 200
+
+Definitions: 'certified' = the decision provably cannot change for any true sequence
+within the conformal bound of the prediction; 'certified AND wrong' should be rare
+(at most about alpha) because it requires the bound to fail for that heart.

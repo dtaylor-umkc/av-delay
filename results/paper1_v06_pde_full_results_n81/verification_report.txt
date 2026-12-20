@@ -1,0 +1,26 @@
+VERIFICATION OF THE PDE CODE AND MODEL
+
+0a Analytic Jacobian vs finite differences: max relative difference 1.2e-07  [PASS]
+0b One-point PDE code reproduces the ODE: max |AV difference| = 1.7e-05 ms, 2.0e-05 ms  [PASS]
+
+0c Choice of the diffusion coefficient D (pilot, rules fixed in advance)
+     D      one-to-one  restricted  median conduction  median mean AV  runtime/heart  passes
+     0.01          75%         33%           105.2 ms        121.6 ms        21.7 s   no
+     0.03          75%         22%            47.8 ms         66.4 ms        21.9 s   no
+      0.1          92%          0%            26.4 ms         65.7 ms        22.3 s   no
+      0.3         100%         42%            25.1 ms        114.8 ms        22.8 s   yes
+        1         100%         75%            18.4 ms        134.5 ms        23.4 s   yes
+   Chosen: D = 0.3 (median conduction time 25.1 ms, target 45 ms)
+
+0d Mesh convergence of the AV intervals (reference: 161 points; tolerance for the 81-point experiment grid: 0.5 ms)
+   heart alpha_V=8.52, K=0.203: max |AV - AV_161| = 0.558 ms (41 points), 0.139 ms (81 points)  [PASS]
+   heart alpha_V=7.68, K=0.285: max |AV - AV_161| = 0.864 ms (41 points), 0.227 ms (81 points)  [PASS]
+   heart alpha_V=5.83, K=0.286: max |AV - AV_161| = 1.272 ms (41 points), 0.334 ms (81 points)  [PASS]
+
+0e Stiffness index S = period x max|eigenvalue| (alpha_V=8.52, K=0.203)
+   ODE (1 point)  max|lambda| =        2.2   S =       15.2
+   41 points      max|lambda| =     1922.0   S =    13484.6
+   81 points      max|lambda| =     7682.0   S =    53895.9
+   161 points     max|lambda| =    30722.0   S =   215541.1
+
+ALL CHECKS PASS: YES
