@@ -363,8 +363,6 @@ If you use this code or data, please cite the archived release:
 }
 ```
 
-A citation for the paper will be added here once it is published.
-
 ## 14. License
 
 - **Code** (everything in `/code`): [MIT License](LICENSE). Anyone may use, modify and redistribute the code, provided the copyright notice is kept.
