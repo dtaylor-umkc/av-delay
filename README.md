@@ -349,7 +349,7 @@ The author defined the research question, made all design decisions (recorded in
 
 If you use this code or data, please cite the archived release:
 
-> Demetrius Taylor and Majid Bani-Yaghoub (2026). *Approximation Error and Decision Fidelity in Surrogate Models of Differential Equations* (Version v1.0.0) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.XXXXXXX](https://doi.org/10.5281/zenodo.25537289)
+> Demetrius Taylor and Majid Bani-Yaghoub (2026). *Approximation Error and Decision Fidelity in Surrogate Models of Differential Equations* (Version v1.0.0) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25537289](https://doi.org/10.5281/zenodo.25537289)
 
 ```bibtex
 @misc{paper1code,
