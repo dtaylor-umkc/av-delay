@@ -5,7 +5,7 @@
 **Author:** Demetrius Taylor, Department of Mathematics & Statistics, University of Missouri - Kansas City  
 **Status:** manuscript in preparation (target: *Electronic Research Archive*, special issue on numerical methods for PDEs).
 The code and results in this repository are final for the first paper (Versions 05 and 06 of the experiment); the manuscript is not yet public.  
-**Contact:** dstfhc@umsystem.edu
+**Contact:** dstfhc@umsystem.edu -or- dtaylor.umkc@gmail.com
 
 ---
 
