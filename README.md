@@ -1,6 +1,6 @@
 # Approximation Error and Decision Fidelity in Surrogate Models of Differential Equations
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/github/1503887820.svg)](https://doi.org/10.5281/zenodo.25537289)
 
 **Author:** Demetrius Taylor, Department of Mathematics & Statistics, University of Missouri - Kansas City  
 **Status:** manuscript in preparation (target: *Electronic Research Archive*, special issue on numerical methods for PDEs).
@@ -349,16 +349,16 @@ The author defined the research question, made all design decisions (recorded in
 
 If you use this code or data, please cite the archived release:
 
-> Demetrius Taylor and Majid Bani-Yaghoub (2026). *Approximation Error and Decision Fidelity in Surrogate Models of Differential Equations* (Version v1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
+> Demetrius Taylor and Majid Bani-Yaghoub (2026). *Approximation Error and Decision Fidelity in Surrogate Models of Differential Equations* (Version v1.0.0) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.XXXXXXX](https://doi.org/10.5281/zenodo.25537289)
 
 ```bibtex
 @misc{paper1code,
   author       = {Taylor, Demetrius and Bani-Yaghoub, Majid},
   title        = {Approximation Error and Decision Fidelity in Surrogate Models of Differential Equations},
   year         = {2026},
-  version      = {v1.0},
+  version      = {v1.0.0},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.XXXXXXX},
+  doi          = {10.5281/zenodo.25537290},
   url          = {https://github.com/dtaylor-umkc/av-delay}
 }
 ```
