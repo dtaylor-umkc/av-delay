@@ -1,6 +1,6 @@
 # License for results and documents
 
-Copyright (c) 2026 [Your Name]
+Copyright (c) 2026 Demetrius Taylor
 
 The contents of the `/results` and `/documents` folders, and the README files of this repository, are licensed under the
 **Creative Commons Attribution 4.0 International License (CC BY 4.0)**.
