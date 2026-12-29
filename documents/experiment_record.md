@@ -2,7 +2,7 @@
 
 ### Surrogate accuracy and decision agreement in ODE and PDE models of atrioventricular timing
 
-This document is the public record of the computational experiments behind the paper *Surrogate Accuracy Does Not Guarantee Decision Agreement: Evidence from ODE and PDE Models of Atrioventricular Timing*. There are two parts:
+This document is the public record of the computational experiments behind the paper *Approximation error and decision fidelity in surrogate models of differential equations*. There are two parts:
 - **Version 05:** the ODE experiment.
 - **Version 06:** six decision rules, decision margins, a certification procedure, and a PDE version of the model.
 
