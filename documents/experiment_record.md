@@ -422,7 +422,7 @@ $S$ grows four-fold with each halving of the grid spacing: the diffusion term ad
 1. for a justification of the initial and boundary conditions;
 2. for a test of whether the results are sensitive to 1–5% changes of them.
 
-The justification and the full results are in Supplement S10.3.
+The justification and the full results are in Appendix B.3 of the paper.
 
 **Design** (`p38_ic_bc_sensitivity.py`, seed 70700). Randomly chosen published patients (80 PDE, 100 ODE) were re-solved with one condition changed at a time:
 
@@ -516,7 +516,7 @@ The justification and the full results are in Supplement S10.3.
 
 ## 9. Why accurate surrogates change decisions
 
-These results follow from the structure of the decision rules. The proofs are short and are given in the paper and its supplement. Section 11 generalizes them to any decision rule.
+These results follow from the structure of the decision rules. The proofs are short and are given in the paper. Section 11 generalizes them to any decision rule.
 
 ### 9.1 The preferred delay is set by the longest beat
 
@@ -764,4 +764,4 @@ For one trained surrogate (`p33`):
 | 22–29 Nov | explanatory analyses of the saved output; dynamics and stiffness analysis; manuscript |
 | 30 Nov | Version 06: decision rules, margins and certification; ODE re-analysis; PDE code; 41-point benchmark (mesh check failed); 81-point benchmark and full run; experiment frozen |
 | 30 Nov–1 Dec | Version 06 figures, tables and manuscript update |
-| 7–8 Dec | sensitivity test of the initial and boundary conditions (advisor's request); supplement Section S10.3 |
+| 7–8 Dec | sensitivity test of the initial and boundary conditions (advisor's request); Appendix B.3 of the paper |

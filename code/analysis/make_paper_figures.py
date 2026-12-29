@@ -193,9 +193,10 @@ Kc = np.array([h["coupling"] for h in ev])
 av_mean = AVs.mean(axis=1)
 av_range = AVs.max(axis=1) - AVs.min(axis=1)
 fig = plt.figure(figsize=(FULL, 2.5))
-gs3 = fig.add_gridspec(1, 5, width_ratios=[1, 1, 0.05, 0.22, 1.2], wspace=0.42)
-axs = [fig.add_subplot(gs3[0, 0]), fig.add_subplot(gs3[0, 1]), fig.add_subplot(gs3[0, 4])]
-cax = fig.add_subplot(gs3[0, 2])
+# panel (a), gap, panel (b), gap, colour bar, gap, panel (c): the gaps hold the axis labels
+gs3 = fig.add_gridspec(1, 7, width_ratios=[1, 0.42, 1, 0.07, 0.05, 0.66, 1.2], wspace=0, left=0.07, right=0.995)
+axs = [fig.add_subplot(gs3[0, 0]), fig.add_subplot(gs3[0, 2]), fig.add_subplot(gs3[0, 6])]
+cax = fig.add_subplot(gs3[0, 4])
 for ax, yv, ylab, letter, title in [(axs[0], av_mean, "mean AV interval (ms)", "a", "Mean AV interval"),
                                      (axs[1], av_range, "beat-to-beat range (ms)", "b", "Beat-to-beat range")]:
     sc = ax.scatter(hearts.alpha_v, yv, c=Kc, cmap="viridis", s=5, lw=0)
@@ -204,6 +205,7 @@ for ax, yv, ylab, letter, title in [(axs[0], av_mean, "mean AV interval (ms)", "
     ax.xaxis.set_minor_formatter(NullFormatter())
     ax.set_xlabel(r"ventricular damping $\alpha_V$")
     ax.set_ylabel(ylab)
+    ax.set_axisbelow(True)
     ax.grid(True)
     headline(ax, letter, title)
 cb = fig.colorbar(sc, cax=cax)

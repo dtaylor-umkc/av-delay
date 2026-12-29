@@ -154,7 +154,7 @@ README.md                           this page
     p37_decision_figures.py         diagnostic figures of the decision analysis
     p38_ic_bc_sensitivity.py        sensitivity of the results to the initial and boundary conditions
     analysis/
-        make_figures.py             all figures and numbers of the full ODE write-up (supplement)
+        make_figures.py             all figures and numbers of the full ODE analysis
         make_paper_figures.py       the ODE figures and numbers of the main paper
         make_v06_figures.py         the PDE, decision-rule and certification figures, tables and numbers
         make_icbc_tables.py         the table and numbers of the initial/boundary-condition sensitivity test
@@ -168,7 +168,7 @@ README.md                           this page
     paper1_v06_pde_small_results_n81/        PDE benchmark run on 81 grid points
     paper1_v06_pde_full_results_n81/         PDE full run on 81 grid points (the PDE results in the paper)
     paper1_v06_ic_bc_sensitivity_small/      sensitivity to the initial and boundary conditions: check run
-    paper1_v06_ic_bc_sensitivity_full/       sensitivity to the initial and boundary conditions (Supplement S10.3)
+    paper1_v06_ic_bc_sensitivity_full/       sensitivity to the initial and boundary conditions (paper, Appendix B.3)
     ic_bc_sensitivity_cache/                 every perturbed AV sequence of the sensitivity test
 /documents
     experiment_record.md            the full record of the experiment: design, development, checks and results
@@ -302,7 +302,7 @@ python analysis/make_icbc_tables.py --sensitivity ../results/paper1_v06_ic_bc_se
        --pde ../results/paper1_v06_pde_full_results_n81
 ```
 
-- **What they write:** PDF figures to `code/figures/`; all quoted numbers to `analysis/numbers.json`, `analysis/paper_numbers.json` and `analysis/v06_numbers.json`; and the supplement's PDE, rule and certification tables to `analysis/v06_tables/`.
+- **What they write:** PDF figures to `code/figures/`; all quoted numbers to `analysis/numbers.json`, `analysis/paper_numbers.json` and `analysis/v06_numbers.json`; and the PDE, rule and certification tables to `analysis/v06_tables/`.
 - **What they compute:** they run no new experiment. `make_figures.py` runs three small illustrative simulations for the explanatory figures, and `make_paper_figures.py` short single-oscillator simulations for the stability, period and stiffness analysis (seconds to a minute). `make_v06_figures.py` only reads saved output; it compares the decisions of the 41- and 81-point PDE models on the 100 patients the two benchmark runs share.
 
 These commands use the results stored in `/results`. To use the output of your own runs instead, replace the paths.

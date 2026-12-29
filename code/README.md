@@ -153,9 +153,9 @@ Written, with PASS/FAIL, to `verification_report.txt` before any experiment:
 | `p36_ode_reanalysis.py` | rule, margin and certification analysis of the saved ODE results |
 | `p37_decision_figures.py` | diagnostic figures of the decision analysis |
 | `p38_ic_bc_sensitivity.py` | sensitivity of the results to 1% and 5% changes of the initial and boundary conditions (PDE and ODE) |
-| `analysis/make_figures.py` | all figures and numbers of the full ODE write-up (supplement) |
+| `analysis/make_figures.py` | all figures and numbers of the full ODE analysis |
 | `analysis/make_paper_figures.py` | the ODE figures and numbers of the main paper, including the stability, period and stiffness analysis |
-| `analysis/make_v06_figures.py` | the PDE, decision-rule and certification figures, supplement tables and numbers |
+| `analysis/make_v06_figures.py` | the PDE, decision-rule and certification figures, tables and numbers |
 | `analysis/make_icbc_tables.py` | the table and numbers of the initial/boundary-condition sensitivity test (`analysis/v06_tables/icbc_summary.tex`, `analysis/icbc_numbers.json`) |
 
 The numbers in the file names show the order in which the modules were developed. Numbers that are missing belong to modules of earlier versions that are not used.
@@ -245,7 +245,7 @@ python analysis/make_icbc_tables.py --sensitivity ../results/paper1_v06_ic_bc_se
 ```
 
 These scripts read the saved results and run no new experiment.
-- **Where the outputs go.** Figures are written to `figures/`. All quoted numbers are written to `analysis/numbers.json`, `analysis/paper_numbers.json` and `analysis/v06_numbers.json`; the supplement's PDE, rule and certification tables to `analysis/v06_tables/`.
+- **Where the outputs go.** Figures are written to `figures/`. All quoted numbers are written to `analysis/numbers.json`, `analysis/paper_numbers.json` and `analysis/v06_numbers.json`; the PDE, rule and certification tables to `analysis/v06_tables/`.
 - **Small illustrative simulations.** `make_figures.py` runs a few for its explanatory figures, and `make_paper_figures.py` for the analysis of a single oscillator (seconds to a minute). `make_v06_figures.py` runs none.
 
 ## Checks of the code and the analysis

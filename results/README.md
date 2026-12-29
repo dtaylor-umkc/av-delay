@@ -12,7 +12,7 @@ This folder contains the complete output of the experiments (ODE and PDE), exact
 | `paper1_v06_pde_small_results_n81/` | `p35_run_pde_experiment.py --nodes 81` | PDE benchmark run on 81 grid points; all verification checks passed. Experiment record, Section 7.7. |
 | `paper1_v06_pde_full_results_n81/` | `p35_run_pde_experiment.py --nodes 81 --full` | PDE full run: 5 repetitions, 35 GP surrogates, 500 evaluation and 200 calibration patients, 17,500 comparisons. **All PDE results in the paper come from this folder.** Experiment record, Sections 7.8 and 13. |
 | `paper1_v06_ic_bc_sensitivity_small/` | `p38_ic_bc_sensitivity.py` | Check run of the sensitivity test (8 PDE and 8 ODE patients). Experiment record, Section 7.9. |
-| `paper1_v06_ic_bc_sensitivity_full/` | `p38_ic_bc_sensitivity.py --full` | Sensitivity of the results to 1% and 5% changes of the initial and boundary conditions (80 PDE and 100 ODE patients, 1,923 solves). Supplement S10.3. Experiment record, Section 7.9. |
+| `paper1_v06_ic_bc_sensitivity_full/` | `p38_ic_bc_sensitivity.py --full` | Sensitivity of the results to 1% and 5% changes of the initial and boundary conditions (80 PDE and 100 ODE patients, 1,923 solves). Paper, Appendix B.3. Experiment record, Section 7.9. |
 | `ic_bc_sensitivity_cache/` | `p38_ic_bc_sensitivity.py` | One JSON file per patient and change, with the full perturbed AV sequence; needed by `analysis/make_icbc_tables.py`. |
 
 ## Files in each run folder
