@@ -1,0 +1,18 @@
+repetition,training_size,fit_seconds,kernel,amplitude,length_scale_log_alpha,length_scale_coupling,log_marginal_likelihood,warning_count,hyperparameter_at_bound,warnings
+4,8,0.194,"2.89**2 * RBF(length_scale=[1.39, 7.02])",8.369532579735171,1.3899823296925746,7.017213313589046,-955.1226310691447,0,0,
+4,12,0.166,"2.19**2 * RBF(length_scale=[0.859, 6.59])",4.804027719830044,0.8589107356218683,6.590582320399139,42.22200435179892,1,0,"ConvergenceWarning: lbfgs failed to converge after 14 iteration(s) (status=2):
+ABNORMAL: 
+
+You might also want to scale the data as shown in"
+4,16,0.165,"2.25**2 * RBF(length_scale=[1.18, 3.42])",5.040304497858272,1.1799446718326367,3.415007999703162,552.0133092067464,0,0,
+4,24,0.399,"2.13**2 * RBF(length_scale=[1.2, 2.62])",4.520921270377572,1.20362148174779,2.6159939141850925,4111.162616932134,0,0,
+4,32,0.903,"2.06**2 * RBF(length_scale=[1.23, 2.29])",4.233976781600007,1.2327168680386478,2.2945867661205672,9837.237993711577,1,0,"ConvergenceWarning: lbfgs failed to converge after 26 iteration(s) (status=2):
+ABNORMAL: 
+
+You might also want to scale the data as shown in"
+4,48,1.083,"2.13**2 * RBF(length_scale=[1.19, 1.81])",4.517962153149674,1.1869169145083962,1.8148183607832133,21892.896977694647,0,0,
+4,64,1.757,"1.93**2 * RBF(length_scale=[0.748, 2.05])",3.712880272631338,0.7480584433662738,2.0461962183802718,31216.53951762997,0,0,
+4,128,13.442,"2.1**2 * RBF(length_scale=[0.715, 1.7])",4.4270182651110686,0.7146616844074979,1.697452954834527,108646.76156431607,1,0,"ConvergenceWarning: lbfgs failed to converge after 15 iteration(s) (status=2):
+ABNORMAL: 
+
+You might also want to scale the data as shown in"

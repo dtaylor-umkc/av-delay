@@ -1,0 +1,50 @@
+PAPER 1 - VERSION 05 - FULL RUN REPORT
+Total elapsed: 2.07 h
+Evaluation hearts: 1000 accepted; 0 of 1008 candidates rejected (strict 1:1 test)
+GP repetitions: 10; training sizes: [8, 12, 16, 24, 32, 48, 64, 128]
+
+1. NUMERICAL ACCURACY AND DECISIONS BY TRAINING SIZE
+   (mean across repetitions; [min-max across repetitions])
+   size |      MAE (ms)        | any disagreement | consequential    | unacceptable | suboptimal | missed
+      8 |    8.36 [  4.15- 21.18] |  50.8% [ 37%- 88%] |  28.5% [ 11%- 51%] |       17.0% |     10.3% |   1.2%
+     12 |    1.95 [  0.83-  3.90] |  24.0% [  9%- 45%] |  10.7% [  4%- 22%] |        2.4% |      7.3% |   0.9%
+     16 |    0.92 [  0.29-  1.76] |  13.0% [  3%- 22%] |   5.5% [  2%- 11%] |        0.6% |      4.1% |   0.8%
+     24 |    0.46 [  0.12-  0.89] |   7.4% [  2%- 12%] |   3.7% [  1%- 10%] |        0.8% |      2.7% |   0.2%
+     32 |    0.34 [  0.15-  0.59] |   5.3% [  1%- 12%] |   2.3% [  0%-  5%] |        0.6% |      1.6% |   0.1%
+     48 |    0.11 [  0.04-  0.24] |   1.8% [  0%-  5%] |   0.7% [  0%-  2%] |        0.2% |      0.5% |   0.0%
+     64 |    0.05 [  0.03-  0.06] |   0.8% [  0%-  1%] |   0.5% [  0%-  1%] |        0.0% |      0.4% |   0.1%
+    128 |    0.01 [  0.01-  0.02] |   0.1% [  0%-  0%] |   0.0% [  0%-  0%] |        0.0% |      0.0% |   0.0%
+
+2. DECISIONS WITHIN PRE-SPECIFIED ACCURACY STRATA (all training sizes pooled;
+   descriptive - cases share GP fits and hearts)
+   MAE stratum |  cases | fits | any disagreement | consequential | unacceptable | suboptimal | missed
+      0-1    ms |  63108 |   80 |             3.2% |          1.2% |         0.1% |       1.1% |   0.0%
+      1-2    ms |   5728 |   70 |            24.4% |          9.7% |         0.5% |       8.4% |   0.7%
+      2-5    ms |   5426 |   61 |            47.9% |         21.5% |         2.2% |      17.4% |   1.9%
+      5-10   ms |   2758 |   43 |            70.3% |         41.7% |        18.5% |      19.4% |   3.7%
+     10-20   ms |   1621 |   28 |            73.2% |         42.9% |        37.1% |       2.1% |   3.7%
+     20-inf  ms |   1359 |   16 |            88.7% |         64.7% |        62.8% |       1.3% |   0.6%
+
+3. ROBUST DECISION (Monte Carlo across evaluation hearts)
+   size | fits disagreeing | mean probability regret | regret CI excludes 0 | mean GP overstatement
+      8 |   9 of 10        |                   0.001 |   0 of 10          | +0.038
+     12 |   7 of 10        |                   0.001 |   0 of 10          | +0.000
+     16 |   8 of 10        |                   0.001 |   0 of 10          | -0.003
+     24 |   7 of 10        |                   0.001 |   0 of 10          | +0.003
+     32 |   5 of 10        |                   0.001 |   0 of 10          | +0.003
+     48 |   5 of 10        |                   0.001 |   0 of 10          | +0.002
+     64 |   5 of 10        |                   0.001 |   0 of 10          | +0.000
+    128 |   2 of 10        |                   0.000 |   0 of 10          | +0.000
+
+4. FOM POPULATION (no GP involved)
+   evaluation hearts: 1000
+   fraction with no acceptable delay (FOM): 0.121
+   fraction with all 17 delays acceptable (FOM): 0.208
+   fraction with a restricted acceptable set (FOM): 0.671
+   median within-heart AV SD (ms): 4.7136
+   median heart-mean AV (ms): 133.918
+   5th-95th pct of heart-mean AV (ms): 95.2-189.7
+
+Definitions: 'consequential' = unacceptable (GP delay violates a FOM constraint),
+suboptimal (FOM-acceptable but higher FOM cost) or missed (FOM has an acceptable
+delay; GP finds none). 'Different delay, equal cost' is a disagreement but not consequential.

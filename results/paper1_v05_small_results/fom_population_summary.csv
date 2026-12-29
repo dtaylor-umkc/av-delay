@@ -1,0 +1,25 @@
+quantity,value
+evaluation hearts,300
+fraction with no acceptable delay (FOM),0.13
+fraction with all 17 delays acceptable (FOM),0.16
+fraction with a restricted acceptable set (FOM),0.71
+median within-heart AV SD (ms),4.6951522429800505
+median heart-mean AV (ms),135.17483195655274
+5th-95th pct of heart-mean AV (ms),99.3-192.0
+FOM preferred delay 120 ms (fraction of feasible),0.12260536398467432
+FOM preferred delay 125 ms (fraction of feasible),0.06130268199233716
+FOM preferred delay 130 ms (fraction of feasible),0.07662835249042145
+FOM preferred delay 135 ms (fraction of feasible),0.0842911877394636
+FOM preferred delay 140 ms (fraction of feasible),0.13793103448275862
+FOM preferred delay 145 ms (fraction of feasible),0.10344827586206896
+FOM preferred delay 150 ms (fraction of feasible),0.08045977011494253
+FOM preferred delay 155 ms (fraction of feasible),0.0842911877394636
+FOM preferred delay 160 ms (fraction of feasible),0.07279693486590039
+FOM preferred delay 165 ms (fraction of feasible),0.05747126436781609
+FOM preferred delay 170 ms (fraction of feasible),0.038314176245210725
+FOM preferred delay 175 ms (fraction of feasible),0.038314176245210725
+FOM preferred delay 180 ms (fraction of feasible),0.03065134099616858
+FOM preferred delay 185 ms (fraction of feasible),0.011494252873563218
+FOM preferred delay 190 ms (fraction of feasible),0.0
+FOM preferred delay 195 ms (fraction of feasible),0.0
+FOM preferred delay 200 ms (fraction of feasible),0.0

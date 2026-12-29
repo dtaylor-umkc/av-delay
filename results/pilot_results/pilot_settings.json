@@ -1,0 +1,99 @@
+{
+  "WORKERS": 6,
+  "DAMPING_LEVELS": [
+    1.0,
+    2.0,
+    5.0,
+    10.0,
+    20.0,
+    50.0
+  ],
+  "COUPLING_VALUES": [
+    0.18,
+    0.2267,
+    0.2733,
+    0.32
+  ],
+  "AMPLITUDES": [
+    0.005,
+    0.01,
+    0.02,
+    0.04
+  ],
+  "WOBBLE_SEED": 20261120,
+  "WOBBLE_COMPONENTS": 5,
+  "WOBBLE_PERIOD_RANGE": [
+    20.0,
+    150.0
+  ],
+  "INITIAL_STATE": [
+    0.1,
+    0.1,
+    -0.1,
+    0.1
+  ],
+  "DISCARD_BEFORE": 80.0,
+  "BEATS_REQUIRED": 200,
+  "END_TIME": 2000.0,
+  "SOLVER": {
+    "method": "BDF",
+    "rtol": 1e-08,
+    "atol": 1e-10,
+    "max_step": 0.04
+  },
+  "PACING_DELAYS_MS": [
+    120.0,
+    125.0,
+    130.0,
+    135.0,
+    140.0,
+    145.0,
+    150.0,
+    155.0,
+    160.0,
+    165.0,
+    170.0,
+    175.0,
+    180.0,
+    185.0,
+    190.0,
+    195.0,
+    200.0
+  ],
+  "MAXIMUM_PACING_FRACTION": 0.25,
+  "MAXIMUM_MEAN_ACTIVATION_MS": 175.0,
+  "PACING_WEIGHT": 0.5,
+  "ACTIVATION_REFERENCE_MS": 200.0,
+  "CRITERIA": {
+    "C1_min_fraction_one_to_one": 0.9,
+    "C2_min_median_spread_ms": 10.0,
+    "C3_min_fraction_nondegenerate_among_relevant": 0.5,
+    "C4_atrial_rate_bounds_bpm": [
+      60.0,
+      100.0
+    ]
+  },
+  "CRITERIA_EXPLANATION": {
+    "C1": "At least 90% of hearts keep 1:1 conduction: every one of the first 200 atrial cycles after the transient has exactly one ventricular event.",
+    "C2": "Median within-heart AV spread (95th minus 5th percentile) is at least 10 ms, i.e. at least two 5-ms candidate-delay steps, so pacing burden can take values between 0% and 100%.",
+    "C3": "Among feasible hearts whose AV intervals reach the candidate range (longest AV > 120 ms), at least half have acceptable delays whose weighted costs differ, so Decision 2 is a real choice rather than a tie-break. Hearts entirely below 120 ms are excluded here because no amount of rate variability can affect them; whether they belong in the population is Decision 3 and is reported separately.",
+    "C4": "The instantaneous atrial rate stays within a 60-100 beats/min resting range."
+  },
+  "PERIOD_CHECK_DAMPING": [
+    1.0,
+    2.0,
+    5.0,
+    10.0,
+    20.0,
+    50.0,
+    100.0,
+    200.0,
+    500.0
+  ],
+  "REFERENCE_SOLVER": {
+    "method": "Radau",
+    "rtol": 1e-12,
+    "atol": 1e-14
+  },
+  "PERIOD_TOLERANCE": 1e-05
+}

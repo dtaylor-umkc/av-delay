@@ -1,0 +1,37 @@
+repetition,training_size,fit_seconds,kernel,amplitude,length_scale_log_alpha,length_scale_coupling,log_marginal_likelihood,warning_count,hyperparameter_at_bound,warnings
+1,8,0.118,"2.4**2 * RBF(length_scale=[3.58, 3.49])",5.748885425291256,3.5814851425528853,3.4907685955751173,-605.4711699202538,0,0,
+1,16,0.256,"5.21**2 * RBF(length_scale=[2.67, 5.86])",27.164083628553417,2.6733224794243244,5.8629557997229504,2864.2872958560674,0,0,
+1,32,1.033,"4.3**2 * RBF(length_scale=[1.32, 5.5])",18.52634029882221,1.3163759528486643,5.495708493485615,14038.043647649303,1,0,"ConvergenceWarning: lbfgs failed to converge after 15 iteration(s) (status=2):
+ABNORMAL: 
+
+You might also want to scale the data as shown in"
+1,64,2.059,"2.46**2 * RBF(length_scale=[0.814, 2.96])",6.040241692054519,0.8140266498892651,2.9624997375745554,41113.382218047445,0,0,
+1,128,8.204,"2.13**2 * RBF(length_scale=[0.834, 1.98])",4.525802980732073,0.8336593530727419,1.9770290188773156,122885.80197766678,0,0,
+2,8,0.112,"5.1**2 * RBF(length_scale=[2.46, 10.2])",26.00090756427,2.4583364153828864,10.247653449345721,-1416.6232929841963,0,0,
+2,16,0.166,"4.53**2 * RBF(length_scale=[1.7, 7.12])",20.53739852331422,1.6971022512855183,7.116937917265602,1180.3280341628526,0,0,
+2,32,0.767,"3.09**2 * RBF(length_scale=[1.18, 4.07])",9.545133811551766,1.177052411151566,4.065960802785107,12803.524007322372,1,0,"ConvergenceWarning: lbfgs failed to converge after 11 iteration(s) (status=2):
+ABNORMAL: 
+
+You might also want to scale the data as shown in"
+2,64,3.357,"2.56**2 * RBF(length_scale=[0.952, 2.49])",6.538048297532384,0.9522703024297767,2.489736087864117,41574.60493682045,1,0,"ConvergenceWarning: lbfgs failed to converge after 15 iteration(s) (status=2):
+ABNORMAL: 
+
+You might also want to scale the data as shown in"
+2,128,13.672,"2.12**2 * RBF(length_scale=[0.836, 1.58])",4.500865304746636,0.8364107463758337,1.5825778231424978,113682.29505560495,0,0,
+3,8,0.107,"1.3**2 * RBF(length_scale=[0.464, 1e+03])",1.6845487304239752,0.46357148143640003,999.9999999999998,-2092.31830865645,1,1,ConvergenceWarning: The optimal value found for dimension 1 of parameter k2__length_scale is close to the specified upper bound 1000.0. Incr
+3,16,0.281,"4.04**2 * RBF(length_scale=[1.62, 4.38])",16.30463871325798,1.62472695539392,4.381534347594742,-149.68360553473127,0,0,
+3,32,1.16,"5.49**2 * RBF(length_scale=[1.51, 3.57])",30.143539800374132,1.5145783020366486,3.573156018938916,10121.733188243485,2,0,"ConvergenceWarning: lbfgs failed to converge after 14 iteration(s) (status=2):
+ABNORMAL: 
+
+You might also want to scale the data as shown in | ConvergenceWarning: lbfgs failed to converge after 33 iteration(s) (status=2):
+ABNORMAL: 
+
+You might also want to scale the data as shown in"
+3,64,2.678,"2.47**2 * RBF(length_scale=[0.885, 1.78])",6.079832130454157,0.8852442654511409,1.7825972796459915,30678.349748684548,1,0,"ConvergenceWarning: lbfgs failed to converge after 16 iteration(s) (status=2):
+ABNORMAL: 
+
+You might also want to scale the data as shown in"
+3,128,16.831,"2.23**2 * RBF(length_scale=[0.728, 1.48])",4.9598120580374445,0.7279759627475383,1.4776505782658838,101012.66908346009,2,0,"ConvergenceWarning: lbfgs failed to converge after 19 iteration(s) (status=2):
+ABNORMAL: 
+
+You might also want to scale the data as shown in"

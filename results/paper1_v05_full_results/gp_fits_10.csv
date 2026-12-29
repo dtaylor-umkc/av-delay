@@ -1,0 +1,30 @@
+repetition,training_size,fit_seconds,kernel,amplitude,length_scale_log_alpha,length_scale_coupling,log_marginal_likelihood,warning_count,hyperparameter_at_bound,warnings
+10,8,0.091,"1.17**2 * RBF(length_scale=[0.483, 1.39])",1.3605544915473184,0.4831557856563428,1.392881833503614,-2199.213920703267,0,0,
+10,12,0.141,"4.92**2 * RBF(length_scale=[1.58, 5.18])",24.172491829644567,1.5780588083296578,5.179609434348989,-1348.9667655033595,0,0,
+10,16,0.217,"6.82**2 * RBF(length_scale=[2.08, 6.24])",46.50062015606841,2.076751239946657,6.241145270479754,893.2064992203472,0,0,
+10,24,0.365,"5.99**2 * RBF(length_scale=[1.48, 5.8])",35.8938851647333,1.4771336697347712,5.800428050837957,5167.53356702722,0,0,
+10,32,0.496,"3.69**2 * RBF(length_scale=[1.37, 3.09])",13.591724557675267,1.3749935287796504,3.0907504932051206,9793.72745342181,0,0,
+10,48,1.478,"3.5**2 * RBF(length_scale=[1.18, 3.35])",12.257246823551483,1.1817973810041609,3.349132433037658,27020.653684883746,1,0,"ConvergenceWarning: lbfgs failed to converge after 16 iteration(s) (status=2):
+ABNORMAL: 
+
+You might also want to scale the data as shown in"
+10,64,2.832,"3.41**2 * RBF(length_scale=[0.825, 3.67])",11.617390132941908,0.8245219859355061,3.672518115695345,39371.17462531423,2,0,"ConvergenceWarning: lbfgs failed to converge after 16 iteration(s) (status=2):
+ABNORMAL: 
+
+You might also want to scale the data as shown in | ConvergenceWarning: lbfgs failed to converge after 17 iteration(s) (status=2):
+ABNORMAL: 
+
+You might also want to scale the data as shown in"
+10,128,17.44,"2.83**2 * RBF(length_scale=[0.971, 1.5])",8.000152155456558,0.9713751525415739,1.4973516705450922,114394.78309888544,4,0,"ConvergenceWarning: lbfgs failed to converge after 16 iteration(s) (status=2):
+ABNORMAL: 
+
+You might also want to scale the data as shown in | ConvergenceWarning: lbfgs failed to converge after 19 iteration(s) (status=2):
+ABNORMAL: 
+
+You might also want to scale the data as shown in | ConvergenceWarning: lbfgs failed to converge after 20 iteration(s) (status=2):
+ABNORMAL: 
+
+You might also want to scale the data as shown in | ConvergenceWarning: lbfgs failed to converge after 22 iteration(s) (status=2):
+ABNORMAL: 
+
+You might also want to scale the data as shown in"

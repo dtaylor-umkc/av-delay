@@ -1,0 +1,18 @@
+repetition,training_size,fit_seconds,kernel,amplitude,length_scale_log_alpha,length_scale_coupling,log_marginal_likelihood,warning_count,hyperparameter_at_bound,warnings
+7,8,0.09,"3.94**2 * RBF(length_scale=[2.41, 7.31])",15.486022781950787,2.40814802253681,7.309463654731246,-1269.8845281303218,0,0,
+7,12,0.118,"1.99**2 * RBF(length_scale=[1, 5.52])",3.979212602275216,1.0023735000329501,5.521197385065769,-889.4978102381148,0,0,
+7,16,0.294,"2.82**2 * RBF(length_scale=[1.59, 3.73])",7.925340411810021,1.590463264595905,3.7271162259872606,1322.7718589082324,0,0,
+7,24,0.451,"2.79**2 * RBF(length_scale=[1.39, 2.61])",7.798769816596367,1.3852500775594614,2.6058490809682895,3203.502971998946,0,0,
+7,32,1.052,"2.32**2 * RBF(length_scale=[1.06, 2.81])",5.377681739161731,1.0627817909648516,2.8103176658398694,8318.6562962452,1,0,"ConvergenceWarning: lbfgs failed to converge after 14 iteration(s) (status=2):
+ABNORMAL: 
+
+You might also want to scale the data as shown in"
+7,48,1.698,"1.99**2 * RBF(length_scale=[0.875, 2.21])",3.9578734769098927,0.8753775931173091,2.2138836082592066,18160.52631033613,1,0,"ConvergenceWarning: lbfgs failed to converge after 12 iteration(s) (status=2):
+ABNORMAL: 
+
+You might also want to scale the data as shown in"
+7,64,3.138,"2.2**2 * RBF(length_scale=[0.857, 2.25])",4.856897402503154,0.8568351484203408,2.2453886876441542,36538.7731851397,0,0,
+7,128,13.235,"2.14**2 * RBF(length_scale=[0.901, 1.27])",4.571999322540986,0.9008545660267955,1.2652774788343013,108146.30969967414,1,0,"ConvergenceWarning: lbfgs failed to converge after 13 iteration(s) (status=2):
+ABNORMAL: 
+
+You might also want to scale the data as shown in"

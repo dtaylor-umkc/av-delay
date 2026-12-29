@@ -1,0 +1,29 @@
+PILOT REPORT - atrial-rate variability and solver period check
+Completed 2026-11-21 03:07:23; total run time 11.5 minutes
+
+PART A - pre-specified criteria (FOM only):
+  C1: At least 90% of hearts keep 1:1 conduction: every one of the first 200 atrial cycles after the transient has exactly one ventricular event.
+  C2: Median within-heart AV spread (95th minus 5th percentile) is at least 10 ms, i.e. at least two 5-ms candidate-delay steps, so pacing burden can take values between 0% and 100%.
+  C3: Among feasible hearts whose AV intervals reach the candidate range (longest AV > 120 ms), at least half have acceptable delays whose weighted costs differ, so Decision 2 is a real choice rather than a tie-break. Hearts entirely below 120 ms are excluded here because no amount of rate variability can affect them; whether they belong in the population is Decision 3 and is reported separately.
+  C4: The instantaneous atrial rate stays within a 60-100 beats/min resting range.
+
+  amplitude | 1:1 kept | median spread | feasible | non-degenerate (relevant / all feasible) | atrial bpm range | C1 C2 C3 C4 | all
+      0.5%  |     96%  |     10.2 ms   |     48%  |    71% of  7 /  45%             |  84.8- 86.7      | Y  Y  Y  Y | PASS
+      1.0%  |     96%  |     20.3 ms   |     48%  |   100% of  9 /  82%             |  83.8- 87.6      | Y  Y  Y  Y | PASS
+      2.0%  |     92%  |     41.0 ms   |     45%  |   100% of 10 / 100%             |  81.8- 89.5      | Y  Y  Y  Y | PASS
+      4.0%  |     67%  |     78.6 ms   |     31%  |   100% of  5 / 100%             |  77.9- 93.3      | N  Y  Y  Y | fail
+
+  RESULT: Version 05 uses amplitude 0.5% (smallest amplitude passing all criteria).
+
+PART B - uncoupled ventricular period (production BDF vs tight Radau reference):
+  alpha_V | mu=0.04*alpha | period (ms) | relative difference | agree | asymptotic (3-2ln2)mu (ms) | RHS per period
+        1 |          0.04 |       699.3 |            2.00e-08 | yes   |                        6.5 |      493
+        2 |          0.08 |       699.7 |            3.90e-09 | yes   |                       12.9 |      546
+        5 |          0.20 |       703.1 |            4.48e-09 | yes   |                       32.3 |      584
+       10 |          0.40 |       714.0 |            9.77e-09 | yes   |                       64.5 |      748
+       20 |          0.80 |       746.2 |            5.81e-09 | yes   |                      129.1 |     1033
+       50 |          2.00 |       879.8 |            3.35e-08 | yes   |                      322.7 |     1700
+      100 |          4.00 |      1185.0 |            3.64e-08 | yes   |                      645.5 |     2448
+      200 |          8.00 |      1879.6 |            2.81e-08 | yes   |                     1291.0 |     3520
+      500 |         20.00 |      4092.4 |            3.01e-08 | yes   |                     3227.4 |     5597
+  All agree within 1e-05: True

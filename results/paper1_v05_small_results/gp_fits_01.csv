@@ -1,0 +1,9 @@
+repetition,training_size,fit_seconds,kernel,amplitude,length_scale_log_alpha,length_scale_coupling,log_marginal_likelihood,warning_count,hyperparameter_at_bound,warnings
+1,8,0.118,"2.4**2 * RBF(length_scale=[3.58, 3.49])",5.748885425291256,3.5814851425528853,3.4907685955751173,-605.4711699202538,0,0,
+1,16,0.256,"5.21**2 * RBF(length_scale=[2.67, 5.86])",27.164083628553417,2.6733224794243244,5.8629557997229504,2864.2872958560674,0,0,
+1,32,1.033,"4.3**2 * RBF(length_scale=[1.32, 5.5])",18.52634029882221,1.3163759528486643,5.495708493485615,14038.043647649303,1,0,"ConvergenceWarning: lbfgs failed to converge after 15 iteration(s) (status=2):
+ABNORMAL: 
+
+You might also want to scale the data as shown in"
+1,64,2.059,"2.46**2 * RBF(length_scale=[0.814, 2.96])",6.040241692054519,0.8140266498892651,2.9624997375745554,41113.382218047445,0,0,
+1,128,8.204,"2.13**2 * RBF(length_scale=[0.834, 1.98])",4.525802980732073,0.8336593530727419,1.9770290188773156,122885.80197766678,0,0,
