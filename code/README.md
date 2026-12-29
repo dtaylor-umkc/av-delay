@@ -1,6 +1,6 @@
 # Code
 
-This folder contains all the code for the experiments in *Surrogate Accuracy Does Not Guarantee Decision Agreement: Evidence from ODE and PDE Models of Atrioventricular Timing*.
+This folder contains all the code for the experiments in *Approximation error and decision fidelity in surrogate models of differential equations*.
 
 - An overview of the research is in the [main README](../README.md).
 - The full description of the design and results is in the [experiment record](../documents/experiment_record.md).
